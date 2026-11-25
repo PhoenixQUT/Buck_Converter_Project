@@ -1,0 +1,3 @@
+Converter Design Basics: https://www.ti.com/lit/ml/slup432/slup432.pdf
+
+STM Board: https://au.mouser.com/en/ProductDetail/STMicroelectronics/NUCLEO-G431RB?qs=T3oQrply3y%252BHSoH%2FYfQbYw%3D%3D
