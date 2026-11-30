@@ -3,3 +3,5 @@ Converter Design Basics: https://www.ti.com/lit/ml/slup432/slup432.pdf
 STM Board: https://au.mouser.com/en/ProductDetail/STMicroelectronics/NUCLEO-G431RB?qs=T3oQrply3y%252BHSoH%2FYfQbYw%3D%3D
 
 Current Sensing: https://www.ti.com/lit/eb/slyy154b/slyy154b.pdf
+
+Low Power (<5W) Resistive Load Testing: https://au.mouser.com/en/ProductDetail/CTS-Electronic-Components/026TB32R101B1A1?qs=GxOUx7aO6nxw3%2FaBSSW89g%3D%3D
