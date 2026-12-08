@@ -1,0 +1,46 @@
+### Buck Converter
+
+Inductor Selection - [2200LL-220-H-RC](https://au.mouser.com/en/ProductDetail/Bourns/2200LL-220-H-RC?qs=d7g9p1yFhWY3N2ZTzmnopw%253D%253D)
+
+MOSFET Q1 - [CSD18511KTT](https://au.mouser.com/en/ProductDetail/Texas-Instruments/CSD18511KTT?qs=BZBei1rCqCASa9OuYBoiCQ%253D%253D)
+
+MOSFET Q2 - [CSD18511KTT](https://au.mouser.com/en/ProductDetail/Texas-Instruments/CSD18511KTT?qs=BZBei1rCqCASa9OuYBoiCQ%253D%253D)
+
+Ceramic Input Capacitor - [RDEC71E476MWK1H03B](https://au.mouser.com/en/ProductDetail/Murata-Electronics/RDEC71E476MWK1H03B?qs=hNud%252FORuBR2PnFvLo9yVJg%253D%253D)
+
+2x Bulk Input Capacitor - [EEU-FM1E221](https://au.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FM1E221?qs=sGAEpiMZZMvwFf0viD3Y3ffldXPLozay7QeMCB2yH2I%253D)
+
+2x Output Capacitor (same as input) - [EEU-FM1E221](https://au.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FM1E221?qs=sGAEpiMZZMvwFf0viD3Y3ffldXPLozay7QeMCB2yH2I%253D)
+
+Gate Driver IC - [UCC27289D](https://au.mouser.com/en/ProductDetail/Texas-Instruments/UCC27289D?qs=eP2BKZSCXI69QYApGJUSmw%253D%253D)
+
+Current Sensing - [MAX4377HASA+](https://au.mouser.com/en/ProductDetail/Analog-Devices-Maxim-Integrated/MAX4377HASA%252b?qs=1eQvB6Dk1vjcxx6NE0kFCw%253D%253D)
+
+### 
+
+##### Gate Driver Supporting Components
+
+1uF Decoupling Cap - [C315C105K3R5TA7303](https://au.mouser.com/en/ProductDetail/KEMET/C315C105K3R5TA7303?qs=vZWlbdSpF0ERoQTBNtwzHw%253D%253D)
+
+0.1uF Bootstrap Cap (50V) - [C320C104K5R5TA7303](https://au.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7303?qs=%25252Bovsqk49SPK3tfq1QgE5Yw%253D%253D)
+
+##### 
+
+##### Current Sensing Amp Supporting Components
+
+2x Current Sense Resistor - [WSL36372L800FEA](https://au.mouser.com/en/ProductDetail/Vishay-Dale/WSL36372L800FEA?qs=eFWhpKjIuGjhIH28C6NIwQ%253D%253D)
+
+0.1uF Decoupling Cap (25V) - [C320C104K3R5TA7303](https://au.mouser.com/en/ProductDetail/KEMET/C320C104K3R5TA7303?qs=QXapti0WIWJ%252FDWXiDKe9rg%253D%253D)
+
+
+
+##### Voltage Measurement (Voltage divider before buffering)
+
+Op-amp - [LF353P](https://au.mouser.com/en/ProductDetail/Texas-Instruments/LF353P?qs=EIjG%25252BN7kn%25252BnHJN43AgArjw%253D%253D)
+
+0.1uF Decoupling Cap (25V) - [C320C104K3R5TA7303](https://au.mouser.com/en/ProductDetail/KEMET/C320C104K3R5TA7303?qs=QXapti0WIWJ%252FDWXiDKe9rg%253D%253D)
+
+2x 100kOhm Vdiv Resistor - [MRS16000C1003FCT00](https://au.mouser.com/en/ProductDetail/Vishay-BC-Components/MRS16000C1003FCT00?qs=mO0hNZfinatwzALrTYaNcQ%253D%253D)
+
+2x 300kOhm Vdiv Resistor - [MRS25000C3003FCT00](https://au.mouser.com/en/ProductDetail/Vishay-BC-Components/MRS25000C3003FCT00?qs=VfXS90KdVcZiJTFuSo0OWw%253D%253D)
+

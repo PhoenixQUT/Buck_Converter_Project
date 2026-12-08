@@ -5,3 +5,11 @@ STM Board: https://au.mouser.com/en/ProductDetail/STMicroelectronics/NUCLEO-G431
 Current Sensing: https://www.ti.com/lit/eb/slyy154b/slyy154b.pdf
 
 Low Power (<5W) Resistive Load Testing: https://au.mouser.com/en/ProductDetail/CTS-Electronic-Components/026TB32R101B1A1?qs=GxOUx7aO6nxw3%2FaBSSW89g%3D%3D
+
+Inductor selection: https://fscdn.rohm.com/en/products/databook/applinote/ic/power/switching_regulator/buck_pwr_ind_app-e.pdf
+
+Capacitor selection: https://www.ti.com/lit/an/slta055/slta055.pdf
+
+Decoupling Info (Use X7R Caps): https://www.analog.com/media/en/training-seminars/tutorials/MT-101.pdf
+
+Dead Time: https://www.vishay.com/docs/49932/49932.pdf
