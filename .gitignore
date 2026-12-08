@@ -1,1 +1,4 @@
 LTSpice/*.raw
+LTSpice/**/*.raw
+PSpice/*.dat
+PSpice/**/*.dat

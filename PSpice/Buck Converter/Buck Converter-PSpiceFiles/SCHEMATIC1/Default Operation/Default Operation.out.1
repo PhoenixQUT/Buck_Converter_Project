@@ -1,0 +1,112 @@
+
+**** 12/08/26 13:42:31 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\Buck Converte
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Default Operation.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 10m 0 SKIPBP 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source BUCK CONVERTER
+C_C1         GND N00208  487u  TC=0,0 
+V_V1         N00208 GND 12Vdc
+L_L1         N00236 N00283  22uH  
+X_X1         N00208 N00766 N00236 CSD18511KTT
+X_X2         N00236 N00494 GND CSD18511KTT
+C_C2         GND N00283  440u  TC=0,0 
+R_R1         GND N00283  2.5 TC=0,0 
+V_V2         N00494 GND  
++PULSE 0 11 {Tdelay} 10n 10n {Ton_L} {T_L}
+V_V3         N00766 N00236  
++PULSE 0 11 0 10n 10n {Ton_H} {T_H}
+R_R2         N00236 GND  10Meg TC=0,0 
+R_R3         N00494 GND  10Meg TC=0,0 
+R_R4         N00766 GND  10Meg TC=0,0 
+.PARAM  tdt=75n ton_l={toff_h - tdt} toff_h={(1-d)*t_h} toff_l={ton_h + tdt}
++  tdelay={tdt/2+ton_h} f=200k t_h={1/f} d={5/12} ton_h={d*t_h} t_l=
++ {ton_l+toff_l}
+
+**** RESUMING "Default Operation.cir" ****
+.END
+
+ERROR(ORPSIM-15142): Node GND is floating
+
+ERROR(ORPSIM-15142): Node N00208 is floating
+
+ERROR(ORPSIM-15142): Node N00236 is floating
+
+ERROR(ORPSIM-15142): Node N00283 is floating
+
+ERROR(ORPSIM-15142): Node N00494 is floating
+
+ERROR(ORPSIM-15142): Node N00766 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.10 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.11 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.12 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.20 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.8 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.7 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.5 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.14 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.9 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.6 is floating
+
+ERROR(ORPSIM-15142): Node X_X1.4 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.10 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.11 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.12 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.20 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.8 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.7 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.5 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.14 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.9 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.6 is floating
+
+ERROR(ORPSIM-15142): Node X_X2.4 is floating
+
