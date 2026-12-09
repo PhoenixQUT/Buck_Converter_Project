@@ -1,26 +1,31 @@
 * source BUCK CONVERTER
-C_Cin1         N00312 N00210  220u  TC=0,0 
-V_V1         N04425 0 12Vdc
-L_L1         N00236 N04783  22uH  
-X_X1         N00210 N00766 N00236 CSD18511KTT
-X_X2         N00236 N00494 0 CSD18511KTT
-C_Cout2         N03486 N00290  220u  TC=0,0 
+C_Cin1         N00312 N00301  220u  TC=0,0 
+V_V1         VIN 0 12Vdc
+L_L1         VS N04783  22uH  
+X_X1         N00301 HO VS CSD18511KTT
+X_X2         VS LO 0 CSD18511KTT
+C_Cout2         N03486 VOUT  220u  TC=0,0 
 R_Rload         0 N04343  2.5 TC=0,0 
-V_V2         N00494 0  
-+PULSE 0 11 {Tdelay} 10n 10n {Ton_L} {T_L}
-V_V3         N00766 N00236  
-+PULSE 0 11 0 10n 10n {Ton_H} {T_H}
+V_V2         N05933 0  
++PULSE 0 3 {Tdelay} 1n 1n {Ton_L} {T_L}
+V_V3         N05926 0  
++PULSE 0 3 0 1n 1n {Ton_H} {T_H}
 R_Resr_cin1         0 N00312  56m TC=0,0 
-C_Cin2         N03398 N00210  220u  TC=0,0 
-C_Cin3         N03430 N00210  47u  TC=0,0 
+C_Cin2         N03398 N00301  220u  TC=0,0 
+C_Cin3         N03430 N00301  47u  TC=0,0 
 R_Resr_cin2         0 N03398  56m TC=0,0 
 R_Resr_cin3         0 N03430  10m TC=0,0 
 R_Resr_cout2         0 N03486  56m TC=0,0 
-C_Cout1         N03732 N00290  220u  TC=0,0 
+C_Cout1         N03732 VOUT  220u  TC=0,0 
 R_Resr_cout1         0 N03732  56m TC=0,0 
-R_Resr_l1         N04783 N00290  8m TC=0,0 
-R_Rsense2         N04343 N00290  2.8m TC=0,0 
-R_Rsense1         N04425 N00210  2.8m TC=0,0 
-.PARAM  ton_l={toff_h - tdt} tdt=75n toff_h={(1-d)*t_h} toff_l={ton_h + tdt}
-+  f=200k tdelay={tdt/2+ton_h} t_h={1/f} d={5/12} ton_h={d*t_h} t_l=
+R_Resr_l1         N04783 VOUT  8m TC=0,0 
+R_Rsense2         N04343 VOUT  2.8m TC=0,0 
+R_Rsense1         N00301 VIN  2.8m TC=0,0 
+C_Cdec         N06715 VIN  1u  TC=0,0 
+R_Resr_cdec         0 N06715  10m TC=0,0 
+C_Cb         N07161 N07152  100n  TC=0,0 
+R_Resr_cb         N07152 VS  10m TC=0,0 
+X_U1         N05933 N05926 VIN VIN 0 N07161 HO VS LO UCC27289 
+.PARAM  tdt=75n ton_l={toff_h - tdt} toff_h={(1-d)*t_h} toff_l={ton_h + tdt}
++  tdelay={tdt/2+ton_h} f=200k t_h={1/f} d={5/12} ton_h={d*t_h} t_l=
 + {ton_l+toff_l}

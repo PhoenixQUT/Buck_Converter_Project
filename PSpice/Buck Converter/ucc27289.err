@@ -1,0 +1,8 @@
+STATUS: PSpice Schematics to Capture translator (23.1.0.d001)
+STATUS:  
+STATUS: Translator started at Wednesday, December 09, 2026 12:24:10
+STATUS: c:\cadence\pspiceti\tools\bin\sch2cap -f "D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\ucc27289.lib" -o "D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\ucc27289.OLB" -i C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install/23.1.0/PSpice.ini -d 0000000000630A80
+INFO(ORSCH-1029): Using existing library 'c:\cadence\pspiceti\tools\Capture\Library\PSpice\modeled.etc'.
+INFO(ORSCH-1031): Created new library 'D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\ucc27289.olb'.
+STATUS: Translator stopped at Wednesday, December 09, 2026 12:24:11
+STATUS: 0 Error messages, 0 Warning messages

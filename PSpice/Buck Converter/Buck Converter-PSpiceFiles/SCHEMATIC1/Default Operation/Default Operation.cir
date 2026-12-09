@@ -6,6 +6,7 @@
 *Libraries: 
 * Profile Libraries :
 * Local Libraries :
+.LIB "../../../ucc27289.lib" 
 * From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
 .lib "nom_pspti.lib" 
 .lib "nom.lib" 
@@ -14,7 +15,10 @@
 .TRAN  0 10m 0 SKIPBP 
 .OPTIONS ADVCONV
 .OPTIONS FILEMODELSEARCH
-.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.PROBE64 N([VIN])
+.PROBE64 I(R_Rsense1)
+.PROBE64 I(R_Rsense2)
+.PROBE64 N([N04343])
 .INC "..\SCHEMATIC1.net" 
 
 
