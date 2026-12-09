@@ -2,3 +2,5 @@ LTSpice/*.raw
 LTSpice/**/*.raw
 PSpice/*.dat
 PSpice/**/*.dat
+
+simulation captures/*

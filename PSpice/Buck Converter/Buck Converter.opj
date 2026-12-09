@@ -6,7 +6,7 @@
     (Folder "Library"
       (File ".\ucc27289.olb"
         (Type "Schematic Library")))
-    ("Allegro Netlist Directory" "allegro")
+    (Allegro Netlist Directory "allegro")
     (DOCKED "TRUE")
     (DOCKING_POSITION "59420")
     (NoModify)
@@ -28,27 +28,30 @@
          ".\buck converter-pspicefiles\schematic1\default operation.sim"
         (DisplayName "SCHEMATIC1-Default Operation")
         (Type "PSpice Profile")))
+    (Folder "Stimulus Files")
+    (Folder "Include Files")
     (Folder "Model Libraries"
-      (Sort User)
       (File ".\ucc27289.lib"
-        (Type "PSpiceLibrary")
-        (DisplayName ".\ucc27289.lib")))
-    (Folder "Stimulus Files"
-      (Sort User))
-    (Folder "Include Files"
+        (DisplayName ".\ucc27289.lib")
+        (Type "PSpiceLibrary"))
       (Sort User)))
   (DefaultLibraryBrowseDirectory "library\PSpice")
   (Folder "Logs")
   (PartMRUSelector
-    (UCC27289
-      (FullPartName "UCC27289.Normal")
+    (L
+      (FullPartName "L.Normal")
       (LibraryName
-         "D:\PERSONAL ENGINEERING PROJECTS\P1 BUCK_CONVERTER\PSPICE\BUCK CONVERTER\UCC27289.OLB")
+         "C:\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
       (DeviceIndex "0"))
     (R
       (FullPartName "R.Normal")
       (LibraryName
          "C:\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (UCC27289
+      (FullPartName "UCC27289.Normal")
+      (LibraryName
+         "D:\PERSONAL ENGINEERING PROJECTS\P1 BUCK_CONVERTER\PSPICE\BUCK CONVERTER\UCC27289.OLB")
       (DeviceIndex "0"))
     (C
       (FullPartName "C.Normal")
@@ -79,11 +82,6 @@
     (CSD18511KTT
       (FullPartName "CSD18511KTT.Normal")
       (LibraryName "C:\CDS_SPB_HOME\CDSSETUP\PSPTILIBDIR\CSD18511KTT.OLB")
-      (DeviceIndex "0"))
-    (L
-      (FullPartName "L.Normal")
-      (LibraryName
-         "C:\CADENCE\PSPICETI\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
       (DeviceIndex "0"))
     (VDC
       (FullPartName "VDC.Normal")
@@ -118,9 +116,9 @@
     (Doc
       (Type "COrSchematicDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 5 1674 24 765")
-        (Scroll "-321 -3")
-        (Zoom "85")
+        (Placement "44 0 1 -1 -1 -1 -1 5 1268 24 765")
+        (Scroll "0 403")
+        (Zoom "170")
         (Occurrence "/"))
       (Path
          "D:\PERSONAL ENGINEERING PROJECTS\P1 BUCK_CONVERTER\PSPICE\BUCK CONVERTER\BUCK CONVERTER.DSN")

@@ -1,143 +1,14 @@
 ("FILE_TYPE"	"PMAP File"
     ("devices"
-        ("C")
-        ("VDC")
-        ("L")
         ("CSD18511KTT")
         ("R")
         ("VPULSE")
+        ("VDCR")
+        ("C")
+        ("L")
         ("Param")
     )
     ("instances"
-        ("Cin1"
-            ("device_name"	"C")
-            ("pspice_path"	"C_Cin1")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"220u")
-                    ("pspice_param"	"VALUE")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("IC"
-                    ("value"	"")
-                    ("pspice_param"	"IC")
-                )
-                ("VOLTAGE"
-                    ("value"	"CMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("CURRENT"
-                    ("value"	"CIMAX")
-                    ("pspice_param"	"CURRENT")
-                )
-                ("KNEE"
-                    ("value"	"CBMAX")
-                    ("pspice_param"	"KNEE")
-                )
-                ("SLOPE"
-                    ("value"	"CSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"CTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("VC1"
-                    ("value"	"0")
-                    ("pspice_param"	"VC1")
-                )
-                ("VC2"
-                    ("value"	"0")
-                    ("pspice_param"	"VC2")
-                )
-            )
-        )
-        ("V1"
-            ("device_name"	"VDC")
-            ("pspice_path"	"V_V1")
-            ("level"	"0")
-            ("model_params"
-                ("DC"
-                    ("value"	"12Vdc")
-                    ("pspice_param"	"DC")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-            )
-        )
-        ("L1"
-            ("device_name"	"L")
-            ("pspice_path"	"L_L1")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"22uH")
-                    ("pspice_param"	"VALUE")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("IL2"
-                    ("value"	"0")
-                    ("pspice_param"	"IL2")
-                )
-                ("IL1"
-                    ("value"	"0")
-                    ("pspice_param"	"IL1")
-                )
-                ("DIELECTRIC"
-                    ("value"	"DSMAX")
-                    ("pspice_param"	"DIELECTRIC")
-                )
-                ("CURRENT"
-                    ("value"	"LMAX")
-                    ("pspice_param"	"CURRENT")
-                )
-                ("IC"
-                    ("value"	"")
-                    ("pspice_param"	"IC")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-            )
-        )
         ("X1"
             ("device_name"	"CSD18511KTT")
             ("pspice_path"	"X_X1")
@@ -173,69 +44,6 @@
                 ("Schematics' Source Library"
                     ("value"	"C:\\ORCAD_DATA\\MYLIBRARIES\\CICLONSEMI.OLB")
                     ("pspice_param"	"Schematics' Source Library")
-                )
-            )
-        )
-        ("Cout2"
-            ("device_name"	"C")
-            ("pspice_path"	"C_Cout2")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"220u")
-                    ("pspice_param"	"VALUE")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("IC"
-                    ("value"	"")
-                    ("pspice_param"	"IC")
-                )
-                ("VOLTAGE"
-                    ("value"	"CMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("CURRENT"
-                    ("value"	"CIMAX")
-                    ("pspice_param"	"CURRENT")
-                )
-                ("KNEE"
-                    ("value"	"CBMAX")
-                    ("pspice_param"	"KNEE")
-                )
-                ("SLOPE"
-                    ("value"	"CSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"CTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("VC1"
-                    ("value"	"0")
-                    ("pspice_param"	"VC1")
-                )
-                ("VC2"
-                    ("value"	"0")
-                    ("pspice_param"	"VC2")
                 )
             )
         )
@@ -380,477 +188,6 @@
                 )
             )
         )
-        ("Resr_cin1"
-            ("device_name"	"R")
-            ("pspice_path"	"R_Resr_cin1")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"56m")
-                    ("pspice_param"	"VALUE")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("VOLTAGE"
-                    ("value"	"RVMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("SLOPE"
-                    ("value"	"RSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"RTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("POWER"
-                    ("value"	"RMAX")
-                    ("pspice_param"	"POWER")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-            )
-        )
-        ("Cin2"
-            ("device_name"	"C")
-            ("pspice_path"	"C_Cin2")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"220u")
-                    ("pspice_param"	"VALUE")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("IC"
-                    ("value"	"")
-                    ("pspice_param"	"IC")
-                )
-                ("VOLTAGE"
-                    ("value"	"CMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("CURRENT"
-                    ("value"	"CIMAX")
-                    ("pspice_param"	"CURRENT")
-                )
-                ("KNEE"
-                    ("value"	"CBMAX")
-                    ("pspice_param"	"KNEE")
-                )
-                ("SLOPE"
-                    ("value"	"CSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"CTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("VC1"
-                    ("value"	"0")
-                    ("pspice_param"	"VC1")
-                )
-                ("VC2"
-                    ("value"	"0")
-                    ("pspice_param"	"VC2")
-                )
-            )
-        )
-        ("Cin3"
-            ("device_name"	"C")
-            ("pspice_path"	"C_Cin3")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"47u")
-                    ("pspice_param"	"VALUE")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("IC"
-                    ("value"	"")
-                    ("pspice_param"	"IC")
-                )
-                ("VOLTAGE"
-                    ("value"	"CMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("CURRENT"
-                    ("value"	"CIMAX")
-                    ("pspice_param"	"CURRENT")
-                )
-                ("KNEE"
-                    ("value"	"CBMAX")
-                    ("pspice_param"	"KNEE")
-                )
-                ("SLOPE"
-                    ("value"	"CSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"CTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("VC1"
-                    ("value"	"0")
-                    ("pspice_param"	"VC1")
-                )
-                ("VC2"
-                    ("value"	"0")
-                    ("pspice_param"	"VC2")
-                )
-            )
-        )
-        ("Resr_cin2"
-            ("device_name"	"R")
-            ("pspice_path"	"R_Resr_cin2")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"56m")
-                    ("pspice_param"	"VALUE")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("VOLTAGE"
-                    ("value"	"RVMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("SLOPE"
-                    ("value"	"RSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"RTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("POWER"
-                    ("value"	"RMAX")
-                    ("pspice_param"	"POWER")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-            )
-        )
-        ("Resr_cin3"
-            ("device_name"	"R")
-            ("pspice_path"	"R_Resr_cin3")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"10m")
-                    ("pspice_param"	"VALUE")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("VOLTAGE"
-                    ("value"	"RVMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("SLOPE"
-                    ("value"	"RSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"RTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("POWER"
-                    ("value"	"RMAX")
-                    ("pspice_param"	"POWER")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-            )
-        )
-        ("Resr_cout2"
-            ("device_name"	"R")
-            ("pspice_path"	"R_Resr_cout2")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"56m")
-                    ("pspice_param"	"VALUE")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("VOLTAGE"
-                    ("value"	"RVMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("SLOPE"
-                    ("value"	"RSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"RTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("POWER"
-                    ("value"	"RMAX")
-                    ("pspice_param"	"POWER")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-            )
-        )
-        ("Cout1"
-            ("device_name"	"C")
-            ("pspice_path"	"C_Cout1")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"220u")
-                    ("pspice_param"	"VALUE")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("IC"
-                    ("value"	"")
-                    ("pspice_param"	"IC")
-                )
-                ("VOLTAGE"
-                    ("value"	"CMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("CURRENT"
-                    ("value"	"CIMAX")
-                    ("pspice_param"	"CURRENT")
-                )
-                ("KNEE"
-                    ("value"	"CBMAX")
-                    ("pspice_param"	"KNEE")
-                )
-                ("SLOPE"
-                    ("value"	"CSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"CTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("VC1"
-                    ("value"	"0")
-                    ("pspice_param"	"VC1")
-                )
-                ("VC2"
-                    ("value"	"0")
-                    ("pspice_param"	"VC2")
-                )
-            )
-        )
-        ("Resr_cout1"
-            ("device_name"	"R")
-            ("pspice_path"	"R_Resr_cout1")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"56m")
-                    ("pspice_param"	"VALUE")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("VOLTAGE"
-                    ("value"	"RVMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("SLOPE"
-                    ("value"	"RSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"RTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("POWER"
-                    ("value"	"RMAX")
-                    ("pspice_param"	"POWER")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-            )
-        )
-        ("Resr_l1"
-            ("device_name"	"R")
-            ("pspice_path"	"R_Resr_l1")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"8m")
-                    ("pspice_param"	"VALUE")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("VOLTAGE"
-                    ("value"	"RVMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("SLOPE"
-                    ("value"	"RSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"RTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("POWER"
-                    ("value"	"RMAX")
-                    ("pspice_param"	"POWER")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
-                )
-            )
-        )
         ("Rsense2"
             ("device_name"	"R")
             ("pspice_path"	"R_Rsense2")
@@ -945,219 +282,737 @@
                 )
             )
         )
+        ("V1"
+            ("device_name"	"VDCR")
+            ("pspice_path"	"RDC_V1")
+            ("level"	"0")
+            ("model_params"
+                ("DC"
+                    ("value"	"12")
+                    ("pspice_param"	"DC")
+                )
+                ("RDC"
+                    ("value"	"1m")
+                    ("pspice_param"	"ACPHASE")
+                )
+                ("AppProp"
+                    ("value"	"DC$Voltage$1$-1")
+                    ("pspice_param"	"AppProp")
+                )
+            )
+        )
+        ("Cin1"
+            ("device_name"	"C")
+            ("pspice_path"	"LESL_Cin1")
+            ("level"	"0")
+            ("model_params"
+                ("VALUE"
+                    ("value"	"220u")
+                    ("pspice_param"	"VALUE")
+                    ("postol"	"20")
+                    ("negtol"	"20")
+                )
+                ("IC"
+                    ("value"	"0")
+                    ("pspice_param"	"IC")
+                )
+                ("ESR"
+                    ("value"	"56m")
+                    ("pspice_param"	"ESR")
+                )
+                ("ESL"
+                    ("value"	"15n")
+                    ("pspice_param"	"ESL")
+                )
+                ("VC1"
+                    ("value"	"")
+                    ("pspice_param"	"VC1")
+                )
+                ("VC2"
+                    ("value"	"")
+                    ("pspice_param"	"VC2")
+                )
+                ("TC1"
+                    ("value"	"")
+                    ("pspice_param"	"TC1")
+                )
+                ("TC2"
+                    ("value"	"")
+                    ("pspice_param"	"TC2")
+                )
+                ("Tolerance"
+                    ("value"	"20")
+                    ("pspice_param"	"Tolerance")
+                )
+                ("AppProp"
+                    ("value"	"InductiveSlave:SRF;SRF:8.7612e+4;PrevCap:220u;PrevESL:15n")
+                    ("pspice_param"	"AppProp")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+                ("VOLTAGE"
+                    ("value"	"CMAX")
+                    ("pspice_param"	"VOLTAGE")
+                )
+                ("SLOPE"
+                    ("value"	"CSMAX")
+                    ("pspice_param"	"SLOPE")
+                )
+                ("RP"
+                    ("value"	"")
+                    ("pspice_param"	"RP")
+                )
+                ("PSpiceModelingAppType"
+                    ("value"	"Capacitor")
+                    ("pspice_param"	"PSpiceModelingAppType")
+                )
+                ("MAX_TEMP"
+                    ("value"	"CTMAX")
+                    ("pspice_param"	"MAX_TEMP")
+                )
+                ("KNEE"
+                    ("value"	"CBMAX")
+                    ("pspice_param"	"KNEE")
+                )
+                ("DIST"
+                    ("value"	"FLAT")
+                    ("pspice_param"	"DIST")
+                )
+                ("CURRENT"
+                    ("value"	"CIMAX")
+                    ("pspice_param"	"CURRENT")
+                )
+            )
+        )
+        ("Cin2"
+            ("device_name"	"C")
+            ("pspice_path"	"LESL_Cin2")
+            ("level"	"0")
+            ("model_params"
+                ("VALUE"
+                    ("value"	"220u")
+                    ("pspice_param"	"VALUE")
+                    ("postol"	"20")
+                    ("negtol"	"20")
+                )
+                ("IC"
+                    ("value"	"0")
+                    ("pspice_param"	"IC")
+                )
+                ("ESR"
+                    ("value"	"56m")
+                    ("pspice_param"	"ESR")
+                )
+                ("ESL"
+                    ("value"	"15n")
+                    ("pspice_param"	"ESL")
+                )
+                ("VC1"
+                    ("value"	"")
+                    ("pspice_param"	"VC1")
+                )
+                ("VC2"
+                    ("value"	"")
+                    ("pspice_param"	"VC2")
+                )
+                ("TC1"
+                    ("value"	"")
+                    ("pspice_param"	"TC1")
+                )
+                ("TC2"
+                    ("value"	"")
+                    ("pspice_param"	"TC2")
+                )
+                ("Tolerance"
+                    ("value"	"20")
+                    ("pspice_param"	"Tolerance")
+                )
+                ("AppProp"
+                    ("value"	"InductiveSlave:SRF;SRF:8.7612e+4;PrevCap:220u;PrevESL:15n")
+                    ("pspice_param"	"AppProp")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+                ("VOLTAGE"
+                    ("value"	"CMAX")
+                    ("pspice_param"	"VOLTAGE")
+                )
+                ("SLOPE"
+                    ("value"	"CSMAX")
+                    ("pspice_param"	"SLOPE")
+                )
+                ("RP"
+                    ("value"	"")
+                    ("pspice_param"	"RP")
+                )
+                ("PSpiceModelingAppType"
+                    ("value"	"Capacitor")
+                    ("pspice_param"	"PSpiceModelingAppType")
+                )
+                ("MAX_TEMP"
+                    ("value"	"CTMAX")
+                    ("pspice_param"	"MAX_TEMP")
+                )
+                ("KNEE"
+                    ("value"	"CBMAX")
+                    ("pspice_param"	"KNEE")
+                )
+                ("DIST"
+                    ("value"	"FLAT")
+                    ("pspice_param"	"DIST")
+                )
+                ("CURRENT"
+                    ("value"	"CIMAX")
+                    ("pspice_param"	"CURRENT")
+                )
+            )
+        )
+        ("Cout1"
+            ("device_name"	"C")
+            ("pspice_path"	"LESL_Cout1")
+            ("level"	"0")
+            ("model_params"
+                ("VALUE"
+                    ("value"	"220u")
+                    ("pspice_param"	"VALUE")
+                    ("postol"	"20")
+                    ("negtol"	"20")
+                )
+                ("IC"
+                    ("value"	"0")
+                    ("pspice_param"	"IC")
+                )
+                ("ESR"
+                    ("value"	"56m")
+                    ("pspice_param"	"ESR")
+                )
+                ("ESL"
+                    ("value"	"15n")
+                    ("pspice_param"	"ESL")
+                )
+                ("VC1"
+                    ("value"	"")
+                    ("pspice_param"	"VC1")
+                )
+                ("VC2"
+                    ("value"	"")
+                    ("pspice_param"	"VC2")
+                )
+                ("TC1"
+                    ("value"	"")
+                    ("pspice_param"	"TC1")
+                )
+                ("TC2"
+                    ("value"	"")
+                    ("pspice_param"	"TC2")
+                )
+                ("Tolerance"
+                    ("value"	"20")
+                    ("pspice_param"	"Tolerance")
+                )
+                ("AppProp"
+                    ("value"	"InductiveSlave:SRF;SRF:8.7612e+4;PrevCap:220u;PrevESL:15n")
+                    ("pspice_param"	"AppProp")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+                ("VOLTAGE"
+                    ("value"	"CMAX")
+                    ("pspice_param"	"VOLTAGE")
+                )
+                ("SLOPE"
+                    ("value"	"CSMAX")
+                    ("pspice_param"	"SLOPE")
+                )
+                ("RP"
+                    ("value"	"")
+                    ("pspice_param"	"RP")
+                )
+                ("PSpiceModelingAppType"
+                    ("value"	"Capacitor")
+                    ("pspice_param"	"PSpiceModelingAppType")
+                )
+                ("MAX_TEMP"
+                    ("value"	"CTMAX")
+                    ("pspice_param"	"MAX_TEMP")
+                )
+                ("KNEE"
+                    ("value"	"CBMAX")
+                    ("pspice_param"	"KNEE")
+                )
+                ("DIST"
+                    ("value"	"FLAT")
+                    ("pspice_param"	"DIST")
+                )
+                ("CURRENT"
+                    ("value"	"CIMAX")
+                    ("pspice_param"	"CURRENT")
+                )
+            )
+        )
+        ("Cout2"
+            ("device_name"	"C")
+            ("pspice_path"	"LESL_Cout2")
+            ("level"	"0")
+            ("model_params"
+                ("VALUE"
+                    ("value"	"220u")
+                    ("pspice_param"	"VALUE")
+                    ("postol"	"20")
+                    ("negtol"	"20")
+                )
+                ("IC"
+                    ("value"	"0")
+                    ("pspice_param"	"IC")
+                )
+                ("ESR"
+                    ("value"	"56m")
+                    ("pspice_param"	"ESR")
+                )
+                ("ESL"
+                    ("value"	"15n")
+                    ("pspice_param"	"ESL")
+                )
+                ("VC1"
+                    ("value"	"")
+                    ("pspice_param"	"VC1")
+                )
+                ("VC2"
+                    ("value"	"")
+                    ("pspice_param"	"VC2")
+                )
+                ("TC1"
+                    ("value"	"")
+                    ("pspice_param"	"TC1")
+                )
+                ("TC2"
+                    ("value"	"")
+                    ("pspice_param"	"TC2")
+                )
+                ("Tolerance"
+                    ("value"	"20")
+                    ("pspice_param"	"Tolerance")
+                )
+                ("AppProp"
+                    ("value"	"InductiveSlave:SRF;SRF:8.7612e+4;PrevCap:220u;PrevESL:15n")
+                    ("pspice_param"	"AppProp")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+                ("VOLTAGE"
+                    ("value"	"CMAX")
+                    ("pspice_param"	"VOLTAGE")
+                )
+                ("SLOPE"
+                    ("value"	"CSMAX")
+                    ("pspice_param"	"SLOPE")
+                )
+                ("RP"
+                    ("value"	"")
+                    ("pspice_param"	"RP")
+                )
+                ("PSpiceModelingAppType"
+                    ("value"	"Capacitor")
+                    ("pspice_param"	"PSpiceModelingAppType")
+                )
+                ("MAX_TEMP"
+                    ("value"	"CTMAX")
+                    ("pspice_param"	"MAX_TEMP")
+                )
+                ("KNEE"
+                    ("value"	"CBMAX")
+                    ("pspice_param"	"KNEE")
+                )
+                ("DIST"
+                    ("value"	"FLAT")
+                    ("pspice_param"	"DIST")
+                )
+                ("CURRENT"
+                    ("value"	"CIMAX")
+                    ("pspice_param"	"CURRENT")
+                )
+            )
+        )
+        ("Cin3"
+            ("device_name"	"C")
+            ("pspice_path"	"LESL_Cin3")
+            ("level"	"0")
+            ("model_params"
+                ("VALUE"
+                    ("value"	"47u")
+                    ("pspice_param"	"VALUE")
+                    ("postol"	"20")
+                    ("negtol"	"20")
+                )
+                ("IC"
+                    ("value"	"0")
+                    ("pspice_param"	"IC")
+                )
+                ("ESR"
+                    ("value"	"10m")
+                    ("pspice_param"	"ESR")
+                )
+                ("ESL"
+                    ("value"	"1n")
+                    ("pspice_param"	"ESL")
+                )
+                ("VC1"
+                    ("value"	"")
+                    ("pspice_param"	"VC1")
+                )
+                ("VC2"
+                    ("value"	"")
+                    ("pspice_param"	"VC2")
+                )
+                ("TC1"
+                    ("value"	"")
+                    ("pspice_param"	"TC1")
+                )
+                ("TC2"
+                    ("value"	"")
+                    ("pspice_param"	"TC2")
+                )
+                ("Tolerance"
+                    ("value"	"20")
+                    ("pspice_param"	"Tolerance")
+                )
+                ("AppProp"
+                    ("value"	"InductiveSlave:SRF;SRF:7.3413e+5;PrevCap:47u;PrevESL:1n")
+                    ("pspice_param"	"AppProp")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+                ("VOLTAGE"
+                    ("value"	"CMAX")
+                    ("pspice_param"	"VOLTAGE")
+                )
+                ("SLOPE"
+                    ("value"	"CSMAX")
+                    ("pspice_param"	"SLOPE")
+                )
+                ("RP"
+                    ("value"	"")
+                    ("pspice_param"	"RP")
+                )
+                ("PSpiceModelingAppType"
+                    ("value"	"Capacitor")
+                    ("pspice_param"	"PSpiceModelingAppType")
+                )
+                ("MAX_TEMP"
+                    ("value"	"CTMAX")
+                    ("pspice_param"	"MAX_TEMP")
+                )
+                ("KNEE"
+                    ("value"	"CBMAX")
+                    ("pspice_param"	"KNEE")
+                )
+                ("DIST"
+                    ("value"	"FLAT")
+                    ("pspice_param"	"DIST")
+                )
+                ("CURRENT"
+                    ("value"	"CIMAX")
+                    ("pspice_param"	"CURRENT")
+                )
+            )
+        )
         ("Cdec"
             ("device_name"	"C")
-            ("pspice_path"	"C_Cdec")
+            ("pspice_path"	"LESL_Cdec")
             ("level"	"0")
             ("model_params"
                 ("VALUE"
                     ("value"	"1u")
                     ("pspice_param"	"VALUE")
+                    ("postol"	"10")
+                    ("negtol"	"10")
+                )
+                ("IC"
+                    ("value"	"0")
+                    ("pspice_param"	"IC")
+                )
+                ("ESR"
+                    ("value"	"10m")
+                    ("pspice_param"	"ESR")
+                )
+                ("ESL"
+                    ("value"	"1n")
+                    ("pspice_param"	"ESL")
+                )
+                ("VC1"
+                    ("value"	"")
+                    ("pspice_param"	"VC1")
+                )
+                ("VC2"
+                    ("value"	"")
+                    ("pspice_param"	"VC2")
+                )
+                ("TC1"
+                    ("value"	"")
+                    ("pspice_param"	"TC1")
+                )
+                ("TC2"
+                    ("value"	"")
+                    ("pspice_param"	"TC2")
+                )
+                ("Tolerance"
+                    ("value"	"10")
+                    ("pspice_param"	"Tolerance")
+                )
+                ("AppProp"
+                    ("value"	"InductiveSlave:SRF;SRF:7.3413e+5;PrevCap:47u;PrevESL:1n")
+                    ("pspice_param"	"AppProp")
                 )
                 ("PSpice Model Type"
                     ("value"	"0011")
                     ("pspice_param"	"PSpice Model Type")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("IC"
-                    ("value"	"")
-                    ("pspice_param"	"IC")
                 )
                 ("VOLTAGE"
                     ("value"	"CMAX")
                     ("pspice_param"	"VOLTAGE")
                 )
-                ("CURRENT"
-                    ("value"	"CIMAX")
-                    ("pspice_param"	"CURRENT")
-                )
-                ("KNEE"
-                    ("value"	"CBMAX")
-                    ("pspice_param"	"KNEE")
-                )
                 ("SLOPE"
                     ("value"	"CSMAX")
                     ("pspice_param"	"SLOPE")
+                )
+                ("RP"
+                    ("value"	"")
+                    ("pspice_param"	"RP")
+                )
+                ("PSpiceModelingAppType"
+                    ("value"	"Capacitor")
+                    ("pspice_param"	"PSpiceModelingAppType")
                 )
                 ("MAX_TEMP"
                     ("value"	"CTMAX")
                     ("pspice_param"	"MAX_TEMP")
                 )
-                ("VC1"
-                    ("value"	"0")
-                    ("pspice_param"	"VC1")
-                )
-                ("VC2"
-                    ("value"	"0")
-                    ("pspice_param"	"VC2")
-                )
-            )
-        )
-        ("Resr_cdec"
-            ("device_name"	"R")
-            ("pspice_path"	"R_Resr_cdec")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"10m")
-                    ("pspice_param"	"VALUE")
+                ("KNEE"
+                    ("value"	"CBMAX")
+                    ("pspice_param"	"KNEE")
                 )
                 ("DIST"
                     ("value"	"FLAT")
                     ("pspice_param"	"DIST")
                 )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("VOLTAGE"
-                    ("value"	"RVMAX")
-                    ("pspice_param"	"VOLTAGE")
-                )
-                ("SLOPE"
-                    ("value"	"RSMAX")
-                    ("pspice_param"	"SLOPE")
-                )
-                ("MAX_TEMP"
-                    ("value"	"RTMAX")
-                    ("pspice_param"	"MAX_TEMP")
-                )
-                ("POWER"
-                    ("value"	"RMAX")
-                    ("pspice_param"	"POWER")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("PSpice Model Type"
-                    ("value"	"0011")
-                    ("pspice_param"	"PSpice Model Type")
+                ("CURRENT"
+                    ("value"	"CIMAX")
+                    ("pspice_param"	"CURRENT")
                 )
             )
         )
         ("Cb"
             ("device_name"	"C")
-            ("pspice_path"	"C_Cb")
+            ("pspice_path"	"LESL_Cb")
             ("level"	"0")
             ("model_params"
                 ("VALUE"
                     ("value"	"100n")
                     ("pspice_param"	"VALUE")
+                    ("postol"	"10")
+                    ("negtol"	"10")
+                )
+                ("IC"
+                    ("value"	"0")
+                    ("pspice_param"	"IC")
+                )
+                ("AppProp"
+                    ("value"	"InductiveSlave:SRF;SRF:7.3413e+5;PrevCap:47u;PrevESL:1n")
+                    ("pspice_param"	"AppProp")
+                )
+                ("Tolerance"
+                    ("value"	"10")
+                    ("pspice_param"	"Tolerance")
+                )
+                ("TC2"
+                    ("value"	"")
+                    ("pspice_param"	"TC2")
+                )
+                ("TC1"
+                    ("value"	"")
+                    ("pspice_param"	"TC1")
+                )
+                ("VC2"
+                    ("value"	"")
+                    ("pspice_param"	"VC2")
+                )
+                ("VC1"
+                    ("value"	"")
+                    ("pspice_param"	"VC1")
+                )
+                ("ESL"
+                    ("value"	"1n")
+                    ("pspice_param"	"ESL")
+                )
+                ("ESR"
+                    ("value"	"10m")
+                    ("pspice_param"	"ESR")
                 )
                 ("PSpice Model Type"
                     ("value"	"0011")
                     ("pspice_param"	"PSpice Model Type")
                 )
-                ("TC2"
-                    ("value"	"0")
-                    ("pspice_param"	"TC2")
-                )
-                ("TC1"
-                    ("value"	"0")
-                    ("pspice_param"	"TC1")
-                )
-                ("DIST"
-                    ("value"	"FLAT")
-                    ("pspice_param"	"DIST")
-                )
-                ("TOLERANCE"
-                    ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
-                )
-                ("IC"
-                    ("value"	"")
-                    ("pspice_param"	"IC")
-                )
                 ("VOLTAGE"
                     ("value"	"CMAX")
                     ("pspice_param"	"VOLTAGE")
-                )
-                ("CURRENT"
-                    ("value"	"CIMAX")
-                    ("pspice_param"	"CURRENT")
-                )
-                ("KNEE"
-                    ("value"	"CBMAX")
-                    ("pspice_param"	"KNEE")
                 )
                 ("SLOPE"
                     ("value"	"CSMAX")
                     ("pspice_param"	"SLOPE")
                 )
+                ("RP"
+                    ("value"	"")
+                    ("pspice_param"	"RP")
+                )
+                ("PSpiceModelingAppType"
+                    ("value"	"Capacitor")
+                    ("pspice_param"	"PSpiceModelingAppType")
+                )
                 ("MAX_TEMP"
                     ("value"	"CTMAX")
                     ("pspice_param"	"MAX_TEMP")
                 )
-                ("VC1"
-                    ("value"	"0")
-                    ("pspice_param"	"VC1")
-                )
-                ("VC2"
-                    ("value"	"0")
-                    ("pspice_param"	"VC2")
-                )
-            )
-        )
-        ("Resr_cb"
-            ("device_name"	"R")
-            ("pspice_path"	"R_Resr_cb")
-            ("level"	"0")
-            ("model_params"
-                ("VALUE"
-                    ("value"	"10m")
-                    ("pspice_param"	"VALUE")
+                ("KNEE"
+                    ("value"	"CBMAX")
+                    ("pspice_param"	"KNEE")
                 )
                 ("DIST"
                     ("value"	"FLAT")
                     ("pspice_param"	"DIST")
                 )
-                ("TOLERANCE"
+                ("CURRENT"
+                    ("value"	"CIMAX")
+                    ("pspice_param"	"CURRENT")
+                )
+            )
+        )
+        ("L1"
+            ("device_name"	"L")
+            ("pspice_path"	"RRDC_L1")
+            ("level"	"0")
+            ("model_params"
+                ("VALUE"
+                    ("value"	"22uH")
+                    ("pspice_param"	"VALUE")
+                    ("postol"	"15")
+                    ("negtol"	"15")
+                )
+                ("IC"
+                    ("value"	"0")
+                    ("pspice_param"	"IC")
+                )
+                ("AppProp"
+                    ("value"	"SRF:")
+                    ("pspice_param"	"AppProp")
+                )
+                ("Tolerance"
+                    ("value"	"15")
+                    ("pspice_param"	"Tolerance")
+                )
+                ("TC2"
                     ("value"	"")
-                    ("pspice_param"	"TOLERANCE")
+                    ("pspice_param"	"TC2")
                 )
-                ("VOLTAGE"
-                    ("value"	"RVMAX")
-                    ("pspice_param"	"VOLTAGE")
+                ("TC1"
+                    ("value"	"")
+                    ("pspice_param"	"TC1")
                 )
-                ("SLOPE"
-                    ("value"	"RSMAX")
-                    ("pspice_param"	"SLOPE")
+                ("IL2"
+                    ("value"	"")
+                    ("pspice_param"	"IL2")
                 )
-                ("MAX_TEMP"
-                    ("value"	"RTMAX")
-                    ("pspice_param"	"MAX_TEMP")
+                ("IL1"
+                    ("value"	"")
+                    ("pspice_param"	"IL1")
                 )
-                ("POWER"
-                    ("value"	"RMAX")
-                    ("pspice_param"	"POWER")
+                ("RDC"
+                    ("value"	"8m")
+                    ("pspice_param"	"RDC")
+                )
+                ("PSpice Model Type"
+                    ("value"	"0011")
+                    ("pspice_param"	"PSpice Model Type")
+                )
+                ("RP"
+                    ("value"	"")
+                    ("pspice_param"	"RP")
+                )
+                ("PSpiceModelingAppType"
+                    ("value"	"Inductor")
+                    ("pspice_param"	"PSpiceModelingAppType")
+                )
+                ("DIST"
+                    ("value"	"FLAT")
+                    ("pspice_param"	"DIST")
+                )
+                ("DIELECTRIC"
+                    ("value"	"DSMAX")
+                    ("pspice_param"	"DIELECTRIC")
+                )
+                ("CURRENT"
+                    ("value"	"LMAX")
+                    ("pspice_param"	"CURRENT")
+                )
+                ("CP"
+                    ("value"	"")
+                    ("pspice_param"	"CP")
+                )
+            )
+        )
+        ("Lv1"
+            ("device_name"	"L")
+            ("pspice_path"	"L_Lv1")
+            ("level"	"0")
+            ("model_params"
+                ("VALUE"
+                    ("value"	"1n")
+                    ("pspice_param"	"VALUE")
+                )
+                ("TC2"
+                    ("value"	"0")
+                    ("pspice_param"	"TC2")
                 )
                 ("TC1"
                     ("value"	"0")
                     ("pspice_param"	"TC1")
                 )
-                ("TC2"
+                ("IL2"
                     ("value"	"0")
-                    ("pspice_param"	"TC2")
+                    ("pspice_param"	"IL2")
+                )
+                ("IL1"
+                    ("value"	"0")
+                    ("pspice_param"	"IL1")
+                )
+                ("DIELECTRIC"
+                    ("value"	"DSMAX")
+                    ("pspice_param"	"DIELECTRIC")
+                )
+                ("CURRENT"
+                    ("value"	"LMAX")
+                    ("pspice_param"	"CURRENT")
+                )
+                ("IC"
+                    ("value"	"")
+                    ("pspice_param"	"IC")
+                )
+                ("TOLERANCE"
+                    ("value"	"")
+                    ("pspice_param"	"TOLERANCE")
+                )
+                ("DIST"
+                    ("value"	"FLAT")
+                    ("pspice_param"	"DIST")
                 )
                 ("PSpice Model Type"
                     ("value"	"0011")
@@ -1170,13 +1025,13 @@
             ("pspice_path"	"")
             ("level"	"0")
             ("model_params"
-                ("tdt"
-                    ("value"	"75n")
-                    ("pspice_param"	"tdt")
-                )
                 ("ton_l"
                     ("value"	"{toff_h - tdt}")
                     ("pspice_param"	"ton_l")
+                )
+                ("tdt"
+                    ("value"	"750n")
+                    ("pspice_param"	"tdt")
                 )
                 ("toff_h"
                     ("value"	"{(1-d)*t_h}")
@@ -1186,13 +1041,13 @@
                     ("value"	"{ton_h + tdt}")
                     ("pspice_param"	"toff_l")
                 )
-                ("tdelay"
-                    ("value"	"{tdt/2+ton_h}")
-                    ("pspice_param"	"tdelay")
-                )
                 ("f"
                     ("value"	"200k")
                     ("pspice_param"	"f")
+                )
+                ("tdelay"
+                    ("value"	"{tdt/2+ton_h}")
+                    ("pspice_param"	"tdelay")
                 )
                 ("t_h"
                     ("value"	"{1/f}")

@@ -1,5 +1,5 @@
 
-**** 12/09/26 12:27:48 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 17:49:52 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -27,42 +27,96 @@
 .TRAN  0 10m 0 SKIPBP 
 .OPTIONS ADVCONV
 .OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
 .INC "..\SCHEMATIC1.net" 
 
 
 
 **** INCLUDING SCHEMATIC1.net ****
 * source BUCK CONVERTER
-C_Cin1         N00312 N00301  220u  TC=0,0 
-V_V1         VIN 0 12Vdc
-L_L1         VS N04783  22uH  
-X_X1         N00301 HO VS CSD18511KTT
+X_X1         N00305 HO VS CSD18511KTT
 X_X2         VS LO 0 CSD18511KTT
-C_Cout2         N03486 VOUT  220u  TC=0,0 
-R_Rload         0 N04343  2.5 TC=0,0 
+R_Rload         0 VLOAD  2.5 TC=0,0 
 V_V2         N05933 0  
 +PULSE 0 3 {Tdelay} 1n 1n {Ton_L} {T_L}
 V_V3         N05926 0  
 +PULSE 0 3 0 1n 1n {Ton_H} {T_H}
-R_Resr_cin1         0 N00312  56m TC=0,0 
-C_Cin2         N03398 N00301  220u  TC=0,0 
-C_Cin3         N03430 N00301  47u  TC=0,0 
-R_Resr_cin2         0 N03398  56m TC=0,0 
-R_Resr_cin3         0 N03430  10m TC=0,0 
-R_Resr_cout2         0 N03486  56m TC=0,0 
-C_Cout1         N03732 VOUT  220u  TC=0,0 
-R_Resr_cout1         0 N03732  56m TC=0,0 
-R_Resr_l1         N04783 VOUT  8m TC=0,0 
-R_Rsense2         N04343 VOUT  2.8m TC=0,0 
-R_Rsense1         N00301 VIN  2.8m TC=0,0 
-C_Cdec         N06715 VIN  1u  TC=0,0 
-R_Resr_cdec         0 N06715  10m TC=0,0 
-C_Cb         N07161 N07152  100n  TC=0,0 
-R_Resr_cb         N07152 VS  10m TC=0,0 
+R_Rsense2         VLOAD VOUT  2.8m TC=0,0 
 X_U1         N05933 N05926 VIN VIN 0 N07161 HO VS LO UCC27289 
-.PARAM  tdt=75n ton_l={toff_h - tdt} toff_h={(1-d)*t_h} toff_l={ton_h + tdt}
-+  tdelay={tdt/2+ton_h} f=200k t_h={1/f} d={5/12} ton_h={d*t_h} t_l=
+R_Rsense1         VIN N00305  2.8m TC=0,0 
+X_V1    N15307 0 SCHEMATIC1_V1 
+X_Cin1    0 N00305 SCHEMATIC1_Cin1 
+X_Cin2    0 N00305 SCHEMATIC1_Cin2 
+X_Cout1    0 VOUT SCHEMATIC1_Cout1 
+X_Cout2    0 VOUT SCHEMATIC1_Cout2 
+X_Cin3    0 N00305 SCHEMATIC1_Cin3 
+X_Cdec    0 VIN SCHEMATIC1_Cdec 
+X_Cb    VS N07161 SCHEMATIC1_Cb 
+X_L1    VS VOUT SCHEMATIC1_L1 
+L_Lv1         N15307 VIN  1n  
+.PARAM  ton_l={toff_h - tdt} tdt=750n toff_h={(1-d)*t_h} toff_l={ton_h + tdt}
++  f=200k tdelay={tdt/2+ton_h} t_h={1/f} d={5/12} ton_h={d*t_h} t_l=
 + {ton_l+toff_l}
+
+.subckt SCHEMATIC1_V1 + -  
+V_V1         _0RDC - 12
+RDC_V1         + _0RDC 1m
+.ends SCHEMATIC1_V1
+
+.subckt SCHEMATIC1_Cin1 1 2  
+C_Cin1         1 _SR C_Cin1 220u IC=0 
+.model         C_Cin1 CAP C=1 DEV=20%     
+RESR_Cin1         _SR _SL 56m 
+LESL_Cin1         _SL 2 15n   
+.ends SCHEMATIC1_Cin1
+
+.subckt SCHEMATIC1_Cin2 1 2  
+C_Cin2         1 _SR C_Cin2 220u IC=0 
+.model         C_Cin2 CAP C=1 DEV=20%     
+RESR_Cin2         _SR _SL 56m 
+LESL_Cin2         _SL 2 15n   
+.ends SCHEMATIC1_Cin2
+
+.subckt SCHEMATIC1_Cout1 1 2  
+C_Cout1         1 _SR C_Cout1 220u IC=0 
+.model         C_Cout1 CAP C=1 DEV=20%     
+RESR_Cout1         _SR _SL 56m 
+LESL_Cout1         _SL 2 15n   
+.ends SCHEMATIC1_Cout1
+
+.subckt SCHEMATIC1_Cout2 1 2  
+C_Cout2         1 _SR C_Cout2 220u IC=0 
+.model         C_Cout2 CAP C=1 DEV=20%     
+RESR_Cout2         _SR _SL 56m 
+LESL_Cout2         _SL 2 15n   
+.ends SCHEMATIC1_Cout2
+
+.subckt SCHEMATIC1_Cin3 1 2  
+C_Cin3         1 _SR C_Cin3 47u IC=0 
+.model         C_Cin3 CAP C=1 DEV=20%     
+RESR_Cin3         _SR _SL 10m 
+LESL_Cin3         _SL 2 1n   
+.ends SCHEMATIC1_Cin3
+
+.subckt SCHEMATIC1_Cdec 1 2  
+C_Cdec         1 _SR C_Cdec 1u IC=0 
+.model         C_Cdec CAP C=1 DEV=10%     
+RESR_Cdec         _SR _SL 10m 
+LESL_Cdec         _SL 2 1n   
+.ends SCHEMATIC1_Cdec
+
+.subckt SCHEMATIC1_Cb 1 2  
+C_Cb         1 _SR C_Cb 100n IC=0 
+.model         C_Cb CAP C=1 DEV=10%     
+RESR_Cb         _SR _SL 10m 
+LESL_Cb         _SL 2 1n   
+.ends SCHEMATIC1_Cb
+
+.subckt SCHEMATIC1_L1 1 2  
+L_L1         1 _SR L_L1 22uH IC=0 
+.model         L_L1 IND L=1 DEV=15%     
+RRDC_L1         _SR 2 8m   
+.ends SCHEMATIC1_L1
 
 **** RESUMING "Default Operation.cir" ****
 .END
@@ -71,7 +125,7 @@ INFO(ORPSIM-15453): Model X_X1.NMOS: Using BSIM VERSION 3.2
 
 INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
 
-**** 12/09/26 12:27:48 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 17:49:52 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -111,7 +165,7 @@ INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
           TT   10.000000E-12   10.000000E-12                   10.000000E-12 
 
 
-**** 12/09/26 12:27:48 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 17:49:52 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -245,7 +299,7 @@ INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
        XPART    0               0            
 
 
-**** 12/09/26 12:27:48 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 17:49:52 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -263,14 +317,52 @@ INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
          TC1    5.250000E-03    5.250000E-03 
          TC2   14.500000E-06   14.500000E-06 
 
+
+**** 12/09/26 17:49:52 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
+
+
+ ****     Capacitor MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_Cin1.C_Cin1   X_Cin2.C_Cin2   X_Cout1.C_Cout1 X_Cout2.C_Cout2 
+           C    1               1               1               1            
+
+
+               X_Cin3.C_Cin3   X_Cdec.C_Cdec   X_Cb.C_Cb       
+           C    1               1               1            
+
+
+**** 12/09/26 17:49:52 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
+
+
+ ****     Inductor MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_L1.L_L1       
+           L    1            
+
 
 INFO(ORPSIM-16627): The following imported models were detected in the design: NMOS01(ucc27289.lib), PMOS01(ucc27289.lib), X_U1.X_U1_U6.dd1(ucc27289.lib), X_U1.X_U1_U7.dd(ucc27289.lib), X_U1.X_U1_U8.dd(ucc27289.lib)
 
-ERROR(ORPSIM-16592): More than one imported model containing transistors or diodes is detected. To simulate this circuit, a minimum of 1 and a maximum of 4 traces are required. Add at least one trace and simulate again.
+ERROR(ORPSIM-16583): More than one imported model containing transistors or diodes is detected. To simulate this circuit, a minimum of 1 and a maximum of 4 traces are required. Reduce the number of traces and simulate again.
 
 
 ABORTING SIMULATION
-**** 12/09/26 12:27:48 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 17:49:52 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -283,30 +375,30 @@ ABORTING SIMULATION
 
 
 Node counts:
-  Top level (NUNODS)                =          17
-  External (NCNODS)                 =         137
-  Total (NUMNOD)                    =         146
+  Top level (NUNODS)                =           8
+  External (NCNODS)                 =         146
+  Total (NUMNOD)                    =         155
 
-Total device count (NUMEL)          =         263
+Total device count (NUMEL)          =         280
   Capacitors (C)                    =          62
   Diodes (D)                        =          11
   VCVS (E)                          =          46
   VCCS (G)                          =           8
-  Inductors (L)                     =           7
+  Inductors (L)                     =          15
   MosFETs (M)                       =           8
-  Resistors (R)                     =          97
+  Resistors (R)                     =          98
   Voltage Sources (V)               =          17
 
-Number of subcircuits (X)           =          29
+Number of subcircuits (X)           =          38
 
 Matrix statistics:
-  Matrix size (NSTOP)               =         216
-  Initial no. elements (NTTAR)      =         611
-  No. elements w/ fillin (NTTBR)    =         611
+  Matrix size (NSTOP)               =         233
+  Initial no. elements (NTTAR)      =         662
+  No. elements w/ fillin (NTTBR)    =         662
   No. fillins (IFILL)               =           0
   No. overflows (NTTOV)             =           0
   No. LU operations (IOPS)          =           0
-  Percent sparsity (PERSPA)         =      98.690
+  Percent sparsity (PERSPA)         =      98.781
 
 Analysis statistics:
   No. total time points (NUMTTP)    =           0
