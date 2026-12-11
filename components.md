@@ -1,14 +1,14 @@
 ### Buck Converter
 
-Inductor Selection - [2200LL-220-H-RC](https://au.mouser.com/en/ProductDetail/Bourns/2200LL-220-H-RC?qs=d7g9p1yFhWY3N2ZTzmnopw%253D%253D)
+~~Inductor Selection -~~ [~~2200LL-220-H-RC~~](https://au.mouser.com/en/ProductDetail/Bourns/2200LL-220-H-RC?qs=d7g9p1yFhWY3N2ZTzmnopw%253D%253D)
 
-MOSFET Q1 - [CSD18511KTT](https://au.mouser.com/en/ProductDetail/Texas-Instruments/CSD18511KTT?qs=BZBei1rCqCASa9OuYBoiCQ%253D%253D)
+New Inductor Selection (Higher Current Rating) - [2300HT-220-V-RC](https://au.mouser.com/en/ProductDetail/Bourns/2300HT-220-V-RC?qs=si6%252F9KjG9Vg2fS6zslLmTA%253D%253D)
 
-MOSFET Q2 - [CSD18511KTT](https://au.mouser.com/en/ProductDetail/Texas-Instruments/CSD18511KTT?qs=BZBei1rCqCASa9OuYBoiCQ%253D%253D)
+MOSFET Q1 and Q2 - [CSD18511KTT](https://au.mouser.com/en/ProductDetail/Texas-Instruments/CSD18511KTT?qs=BZBei1rCqCASa9OuYBoiCQ%253D%253D)
 
-Ceramic Input Capacitor - [RDEC71E476MWK1H03B](https://au.mouser.com/en/ProductDetail/Murata-Electronics/RDEC71E476MWK1H03B?qs=hNud%252FORuBR2PnFvLo9yVJg%253D%253D)
+2x Ceramic Input Capacitor - [RDEC71E476MWK1H03B](https://au.mouser.com/en/ProductDetail/Murata-Electronics/RDEC71E476MWK1H03B?qs=hNud%252FORuBR2PnFvLo9yVJg%253D%253D)
 
-2x Bulk Input Capacitor - [EEU-FM1E221](https://au.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FM1E221?qs=sGAEpiMZZMvwFf0viD3Y3ffldXPLozay7QeMCB2yH2I%253D)
+~~2x Bulk Input Capacitor -~~ [~~EEU-FM1E221~~](https://au.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FM1E221?qs=sGAEpiMZZMvwFf0viD3Y3ffldXPLozay7QeMCB2yH2I%253D)
 
 2x Output Capacitor (same as input) - [EEU-FM1E221](https://au.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FM1E221?qs=sGAEpiMZZMvwFf0viD3Y3ffldXPLozay7QeMCB2yH2I%253D)
 

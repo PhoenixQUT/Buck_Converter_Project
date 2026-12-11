@@ -1,5 +1,5 @@
 
-**** 12/09/26 17:50:00 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 21:20:49 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -27,18 +27,18 @@
 .TRAN  0 10m 0 SKIPBP 
 .OPTIONS ADVCONV
 .OPTIONS FILEMODELSEARCH
-.PROBE64 I(R_Rsense2)
 .PROBE64 I(R_Rsense1)
-.PROBE64 N([VIN])
 .PROBE64 N([VLOAD])
+.PROBE64 I(R_Rsense2)
+.PROBE64 N([VIN])
 .INC "..\SCHEMATIC1.net" 
 
 
 
 **** INCLUDING SCHEMATIC1.net ****
 * source BUCK CONVERTER
-X_X1         N00305 HO VS CSD18511KTT
-X_X2         VS LO 0 CSD18511KTT
+X_X1         N18521 HO VS CSD18511KTT
+X_X2         N18586 LO 0 CSD18511KTT
 R_Rload         0 VLOAD  2.5 TC=0,0 
 V_V2         N05933 0  
 +PULSE 0 3 {Tdelay} 1n 1n {Ton_L} {T_L}
@@ -48,37 +48,27 @@ R_Rsense2         VLOAD VOUT  2.8m TC=0,0
 X_U1         N05933 N05926 VIN VIN 0 N07161 HO VS LO UCC27289 
 R_Rsense1         VIN N00305  2.8m TC=0,0 
 X_V1    N15307 0 SCHEMATIC1_V1 
-X_Cin1    0 N00305 SCHEMATIC1_Cin1 
-X_Cin2    0 N00305 SCHEMATIC1_Cin2 
-X_Cout1    0 VOUT SCHEMATIC1_Cout1 
+X_Cout1    0 N18663 SCHEMATIC1_Cout1 
 X_Cout2    0 VOUT SCHEMATIC1_Cout2 
-X_Cin3    0 N00305 SCHEMATIC1_Cin3 
+X_Cin2    0 N00305 SCHEMATIC1_Cin2 
 X_Cdec    0 VIN SCHEMATIC1_Cdec 
 X_Cb    VS N07161 SCHEMATIC1_Cb 
-X_L1    VS VOUT SCHEMATIC1_L1 
+X_L1    N18622 VOUT SCHEMATIC1_L1 
 L_Lv1         N15307 VIN  1n  
-.PARAM  ton_l={toff_h - tdt} tdt=750n toff_h={(1-d)*t_h} toff_l={ton_h + tdt}
-+  f=200k tdelay={tdt/2+ton_h} t_h={1/f} d={5/12} ton_h={d*t_h} t_l=
+X_Cin1    0 N18420 SCHEMATIC1_Cin1 
+R_R1         N18420 N00305  1n TC=0,0 
+R_R2         N18521 N00305  1n TC=0,0 
+R_R3         VS N18586  1n TC=0,0 
+R_R4         N18622 VS  1n TC=0,0 
+R_R5         VOUT N18663  1n TC=0,0 
+.PARAM  tdt=100n ton_l={toff_h - tdt} toff_h={(1-d)*t_h} toff_l={ton_h + tdt}
++  tdelay={tdt/2+ton_h} f=200k t_h={1/f} d={5/12} ton_h={d*t_h} t_l=
 + {ton_l+toff_l}
 
 .subckt SCHEMATIC1_V1 + -  
 V_V1         _0RDC - 12
 RDC_V1         + _0RDC 1m
 .ends SCHEMATIC1_V1
-
-.subckt SCHEMATIC1_Cin1 1 2  
-C_Cin1         1 _SR C_Cin1 220u IC=0 
-.model         C_Cin1 CAP C=1 DEV=20%     
-RESR_Cin1         _SR _SL 56m 
-LESL_Cin1         _SL 2 15n   
-.ends SCHEMATIC1_Cin1
-
-.subckt SCHEMATIC1_Cin2 1 2  
-C_Cin2         1 _SR C_Cin2 220u IC=0 
-.model         C_Cin2 CAP C=1 DEV=20%     
-RESR_Cin2         _SR _SL 56m 
-LESL_Cin2         _SL 2 15n   
-.ends SCHEMATIC1_Cin2
 
 .subckt SCHEMATIC1_Cout1 1 2  
 C_Cout1         1 _SR C_Cout1 220u IC=0 
@@ -94,12 +84,12 @@ RESR_Cout2         _SR _SL 56m
 LESL_Cout2         _SL 2 15n   
 .ends SCHEMATIC1_Cout2
 
-.subckt SCHEMATIC1_Cin3 1 2  
-C_Cin3         1 _SR C_Cin3 47u IC=0 
-.model         C_Cin3 CAP C=1 DEV=20%     
-RESR_Cin3         _SR _SL 10m 
-LESL_Cin3         _SL 2 1n   
-.ends SCHEMATIC1_Cin3
+.subckt SCHEMATIC1_Cin2 1 2  
+C_Cin2         1 _SR C_Cin2 47u IC=0 
+.model         C_Cin2 CAP C=1 DEV=20%     
+RESR_Cin2         _SR _SL 10m 
+LESL_Cin2         _SL 2 1n   
+.ends SCHEMATIC1_Cin2
 
 .subckt SCHEMATIC1_Cdec 1 2  
 C_Cdec         1 _SR C_Cdec 1u IC=0 
@@ -121,6 +111,13 @@ L_L1         1 _SR L_L1 22uH IC=0
 RRDC_L1         _SR 2 8m   
 .ends SCHEMATIC1_L1
 
+.subckt SCHEMATIC1_Cin1 1 2  
+C_Cin1         1 _SR C_Cin1 47u IC=0 
+.model         C_Cin1 CAP C=1 DEV=20%     
+RESR_Cin1         _SR _SL 10m 
+LESL_Cin1         _SL 2 1n   
+.ends SCHEMATIC1_Cin1
+
 **** RESUMING "Default Operation.cir" ****
 .END
 
@@ -128,7 +125,7 @@ INFO(ORPSIM-15453): Model X_X1.NMOS: Using BSIM VERSION 3.2
 
 INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
 
-**** 12/09/26 17:50:00 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 21:20:49 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -168,7 +165,7 @@ INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
           TT   10.000000E-12   10.000000E-12                   10.000000E-12 
 
 
-**** 12/09/26 17:50:00 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 21:20:49 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -302,7 +299,7 @@ INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
        XPART    0               0            
 
 
-**** 12/09/26 17:50:00 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 21:20:49 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -321,7 +318,7 @@ INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
          TC2   14.500000E-06   14.500000E-06 
 
 
-**** 12/09/26 17:50:00 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 21:20:49 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -334,15 +331,15 @@ INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
 
 
 
-               X_Cin1.C_Cin1   X_Cin2.C_Cin2   X_Cout1.C_Cout1 X_Cout2.C_Cout2 
+               X_Cout1.C_Cout1 X_Cout2.C_Cout2 X_Cin2.C_Cin2   X_Cdec.C_Cdec   
            C    1               1               1               1            
 
 
-               X_Cin3.C_Cin3   X_Cdec.C_Cdec   X_Cb.C_Cb       
-           C    1               1               1            
+               X_Cb.C_Cb       X_Cin1.C_Cin1   
+           C    1               1            
 
 
-**** 12/09/26 17:50:00 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 21:20:49 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -362,7 +359,7 @@ INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
 
           JOB CONCLUDED
 
-**** 12/09/26 17:50:00 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+**** 12/09/26 21:20:49 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
 
  ** Profile: "SCHEMATIC1-Default Operation"  [ D:\Personal Engineering Projects\P1 Buck_Converter\PSpice\Buck Converter\buck converte
 
@@ -374,5 +371,5 @@ INFO(ORPSIM-15453): Model X_X2.NMOS: Using BSIM VERSION 3.2
 
 
 
-  Total job time (using Solver 1)   =      441.34
+  Total job time (using Solver 1)   =      421.74
 

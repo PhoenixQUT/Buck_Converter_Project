@@ -3,7 +3,7 @@
 @Settings: 0 1
 @General:
 ProfileName= "Default Operation" 
-ProfileFile= "Default Operation.sim" 
+ProfileFile= "default operation.sim" 
 Connectivity= "SCHEMATIC1.net" 
 NetlistFile= "Default Operation.cir" 
 DataFile= "Default Operation.dat" 
