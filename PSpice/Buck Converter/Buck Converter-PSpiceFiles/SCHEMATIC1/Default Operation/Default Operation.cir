@@ -12,7 +12,7 @@
 .lib "nom.lib" 
 
 *Analysis directives: 
-.TRAN  0 10m 0 SKIPBP 
+.TRAN  0 4m 0 SKIPBP 
 .OPTIONS ADVCONV
 .OPTIONS FILEMODELSEARCH
 .PROBE64 I(R_Rsense1)

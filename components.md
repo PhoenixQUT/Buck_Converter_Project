@@ -2,7 +2,9 @@
 
 ~~Inductor Selection -~~ [~~2200LL-220-H-RC~~](https://au.mouser.com/en/ProductDetail/Bourns/2200LL-220-H-RC?qs=d7g9p1yFhWY3N2ZTzmnopw%253D%253D)
 
-New Inductor Selection (Higher Current Rating) - [2300HT-220-V-RC](https://au.mouser.com/en/ProductDetail/Bourns/2300HT-220-V-RC?qs=si6%252F9KjG9Vg2fS6zslLmTA%253D%253D)
+~~New Inductor Selection (Higher Current Rating) -~~ [~~2300HT-220-V-RC~~](https://au.mouser.com/en/ProductDetail/Bourns/2300HT-220-V-RC?qs=si6%252F9KjG9Vg2fS6zslLmTA%253D%253D)
+
+Final Inductor Selection (21A rating, 40A Saturation) [1140-220K-RC](https://au.mouser.com/en/ProductDetail/Bourns/1140-220K-RC?qs=sGAEpiMZZMv126LJFLh8yw3B7ew71Z266AJnRlqDH48%253D)
 
 MOSFET Q1 and Q2 - [CSD18511KTT](https://au.mouser.com/en/ProductDetail/Texas-Instruments/CSD18511KTT?qs=BZBei1rCqCASa9OuYBoiCQ%253D%253D)
 
@@ -10,7 +12,7 @@ MOSFET Q1 and Q2 - [CSD18511KTT](https://au.mouser.com/en/ProductDetail/Texas-In
 
 ~~2x Bulk Input Capacitor -~~ [~~EEU-FM1E221~~](https://au.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FM1E221?qs=sGAEpiMZZMvwFf0viD3Y3ffldXPLozay7QeMCB2yH2I%253D)
 
-2x Output Capacitor (same as input) - [EEU-FM1E221](https://au.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FM1E221?qs=sGAEpiMZZMvwFf0viD3Y3ffldXPLozay7QeMCB2yH2I%253D)
+2x Output Capacitor - [EEU-FM1E221](https://au.mouser.com/en/ProductDetail/Panasonic-Industry/EEU-FM1E221?qs=sGAEpiMZZMvwFf0viD3Y3ffldXPLozay7QeMCB2yH2I%253D)
 
 Gate Driver IC - [UCC27289D](https://au.mouser.com/en/ProductDetail/Texas-Instruments/UCC27289D?qs=eP2BKZSCXI69QYApGJUSmw%253D%253D)
 

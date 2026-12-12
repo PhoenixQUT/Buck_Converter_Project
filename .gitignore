@@ -4,3 +4,4 @@ PSpice/*.dat
 PSpice/**/*.dat
 
 simulation captures/*
+Figures/*

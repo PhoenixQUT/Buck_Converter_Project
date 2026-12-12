@@ -23,8 +23,8 @@ R_R2         N18521 N00305  1n TC=0,0
 R_R3         VS N18586  1n TC=0,0 
 R_R4         N18622 VS  1n TC=0,0 
 R_R5         VOUT N18663  1n TC=0,0 
-.PARAM  tdt=100n ton_l={toff_h - tdt} toff_h={(1-d)*t_h} toff_l={ton_h + tdt}
-+  tdelay={tdt/2+ton_h} f=200k t_h={1/f} d={5/12} ton_h={d*t_h} t_l=
+.PARAM  ton_l={toff_h - tdt} tdt=100n toff_h={(1-d)*t_h} toff_l={ton_h + tdt}
++  f=200k tdelay={tdt/2+ton_h} t_h={1/f} d={5/12} ton_h={d*t_h} t_l=
 + {ton_l+toff_l}
 
 .subckt SCHEMATIC1_V1 + -  
