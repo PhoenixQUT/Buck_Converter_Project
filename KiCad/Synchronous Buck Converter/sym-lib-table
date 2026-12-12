@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "1-LIB_UCC27289D_Gate_Driver") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/1-LIB_UCC27289D_Gate_Driver.kicad_sym") (options "") (descr ""))
+	(lib (name "2-LIB_MAX4377TASA_Current_Amp_Equivalent") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/2-LIB_MAX4377TASA_Current_Amp_Equivalent.kicad_sym") (options "") (descr ""))
+	(lib (name "3-LIB_LF353P_Voltage_Amp") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/3-LIB_LF353P_Voltage_Amp.kicad_sym") (options "") (descr ""))
+	(lib (name "4-LIB_CSD18511KTT_MOSFET") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/4-LIB_CSD18511KTT_MOSFET.kicad_sym") (options "") (descr ""))
+	(lib (name "6-LIB_RDEC71E476MWK1H03B_Input_Cap") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/6-LIB_RDEC71E476MWK1H03B_Input_Cap.kicad_sym") (options "") (descr ""))
+	(lib (name "7-LIB_EEU-FM1E221_Output_Cap") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/7-LIB_EEU-FM1E221_Output_Cap.kicad_sym") (options "") (descr ""))
+	(lib (name "11-LIB_WSL36372L800FEA_Current_Sense_Resistor") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/11-LIB_WSL36372L800FEA_Current_Sense_Resistor.kicad_sym") (options "") (descr ""))
+)
