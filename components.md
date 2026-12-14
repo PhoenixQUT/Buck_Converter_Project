@@ -4,7 +4,9 @@
 
 ~~New Inductor Selection (Higher Current Rating) -~~ [~~2300HT-220-V-RC~~](https://au.mouser.com/en/ProductDetail/Bourns/2300HT-220-V-RC?qs=si6%252F9KjG9Vg2fS6zslLmTA%253D%253D)
 
-Final Inductor Selection (21A rating, 40A Saturation) [1140-220K-RC](https://au.mouser.com/en/ProductDetail/Bourns/1140-220K-RC?qs=sGAEpiMZZMv126LJFLh8yw3B7ew71Z266AJnRlqDH48%253D)
+~~Final Inductor Selection (21A rating, 40A Saturation)~~ [~~1140-220K-RC~~](https://au.mouser.com/en/ProductDetail/Bourns/1140-220K-RC?qs=sGAEpiMZZMv126LJFLh8yw3B7ew71Z266AJnRlqDH48%253D)
+
+Cheaper (With Higher DC Current + CAD Models) Inductor - [74437529203220](https://au.mouser.com/en/ProductDetail/Wurth-Elektronik/74437529203220?qs=f9yNj16SXrL3oaZ%25252Bg4IsLA%253D%253D)
 
 MOSFET Q1 and Q2 - [CSD18511KTT](https://au.mouser.com/en/ProductDetail/Texas-Instruments/CSD18511KTT?qs=BZBei1rCqCASa9OuYBoiCQ%253D%253D)
 
@@ -45,4 +47,24 @@ Op-amp - [LF353P](https://au.mouser.com/en/ProductDetail/Texas-Instruments/LF353
 2x 100kOhm Vdiv Resistor - [MRS16000C1003FCT00](https://au.mouser.com/en/ProductDetail/Vishay-BC-Components/MRS16000C1003FCT00?qs=mO0hNZfinatwzALrTYaNcQ%253D%253D)
 
 2x 300kOhm Vdiv Resistor - [MRS25000C3003FCT00](https://au.mouser.com/en/ProductDetail/Vishay-BC-Components/MRS25000C3003FCT00?qs=VfXS90KdVcZiJTFuSo0OWw%253D%253D)
+
+
+
+###### **Added Components (MCU and Power Connection)**
+
+2x Screw Mounts - [39380-0102](https://au.mouser.com/en/ProductDetail/Molex/39380-0102?qs=sGAEpiMZZMvPvGwLNS671xHdCKoyX3kEBtLywtcixNk%253D)
+
+8 Pin Header - [67996-208HLF](https://au.mouser.com/en/ProductDetail/Amphenol-FCI/67996-208HLF?qs=zh4O8xspOuzBGfCscc1jQA%253D%253D)
+
+4x 3.3V Zener Diodes - [BZX55C3V3-TR](https://au.mouser.com/en/ProductDetail/Vishay-Semiconductors/BZX55C3V3-TR?qs=oNDV51lhjEOXHzaj5oUL6w%253D%253D)
+
+4x ADC Filter (C0G Ceramic) Caps - [K821J15C0GF5TL2](https://au.mouser.com/en/ProductDetail/Vishay-BC-Components/K821J15C0GF5TL2?qs=ZjM2s42DDyYMfkjfFz4AlA%253D%253D)
+
+8x ADC Filter (Metal Film) Resistors - [MBB0207VC5100FCT00](https://au.mouser.com/en/ProductDetail/Vishay/MBB0207VC5100FCT00?qs=sGAEpiMZZMsPqMdJzcrNwnu7zgZRIOF5S0mTSLbzkRvdG6TYnvE71Q%253D%253D)
+
+
+
+###### **Not Included in BoM (As any board can be used)**
+
+STM32 Development Kit - [NUCLEO-F411RE](https://au.mouser.com/en/ProductDetail/STMicroelectronics/NUCLEO-F411RE?qs=Zt3UNFD9mQjdEJg18RwZ2g%253D%253D)
 
