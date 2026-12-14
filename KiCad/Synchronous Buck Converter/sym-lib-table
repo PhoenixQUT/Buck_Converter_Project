@@ -8,7 +8,7 @@
 	(lib (name "7-LIB_EEU-FM1E221_Output_Cap") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/7-LIB_EEU-FM1E221_Output_Cap.kicad_sym") (options "") (descr ""))
 	(lib (name "11-LIB_WSL36372L800FEA_Current_Sense_Resistor") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/11-LIB_WSL36372L800FEA_Current_Sense_Resistor.kicad_sym") (options "") (descr ""))
 	(lib (name "14-LIB_39380-0102_Screw_Mount") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/14-LIB_39380-0102_Screw_Mount.kicad_sym") (options "") (descr ""))
-	(lib (name "16-LIB_BZX55C3V3-TR_Zener") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/16-LIB_BZX55C3V3-TR_Zener.kicad_sym") (options "") (descr ""))
 	(lib (name "17-LIB_K821J15C0GF5TL2_RC_Cap") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/17-LIB_K821J15C0GF5TL2_RC_Cap.kicad_sym") (options "") (descr ""))
 	(lib (name "15-LIB_67996-208HLF_8Pin_Header") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/15-LIB_67996-208HLF_8Pin_Header.kicad_sym") (options "") (descr ""))
+	(lib (name "16-LIB_1SS384TE85LF_Schottky") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Symbols/16-LIB_1SS384TE85LF_Schottky.kicad_sym") (options "") (descr ""))
 )

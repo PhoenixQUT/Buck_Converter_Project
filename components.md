@@ -56,11 +56,11 @@ Op-amp - [LF353P](https://au.mouser.com/en/ProductDetail/Texas-Instruments/LF353
 
 8 Pin Header - [67996-208HLF](https://au.mouser.com/en/ProductDetail/Amphenol-FCI/67996-208HLF?qs=zh4O8xspOuzBGfCscc1jQA%253D%253D)
 
-4x 3.3V Zener Diodes - [BZX55C3V3-TR](https://au.mouser.com/en/ProductDetail/Vishay-Semiconductors/BZX55C3V3-TR?qs=oNDV51lhjEOXHzaj5oUL6w%253D%253D)
+2x 0.23V Schottky Diodes - [1SS384TE85LF](https://au.mouser.com/en/ProductDetail/Toshiba/1SS384TE85LF?qs=3kEcuH7qFhcYSVeDNmL3eg%253D%253D)
 
 4x ADC Filter (C0G Ceramic) Caps - [K821J15C0GF5TL2](https://au.mouser.com/en/ProductDetail/Vishay-BC-Components/K821J15C0GF5TL2?qs=ZjM2s42DDyYMfkjfFz4AlA%253D%253D)
 
-8x ADC Filter (Metal Film) Resistors - [MBB0207VC5100FCT00](https://au.mouser.com/en/ProductDetail/Vishay/MBB0207VC5100FCT00?qs=sGAEpiMZZMsPqMdJzcrNwnu7zgZRIOF5S0mTSLbzkRvdG6TYnvE71Q%253D%253D)
+8x 510Ohm ADC Filter (Metal Film) Resistors - [MBB0207VC5100FCT00](https://au.mouser.com/en/ProductDetail/Vishay/MBB0207VC5100FCT00?qs=sGAEpiMZZMsPqMdJzcrNwnu7zgZRIOF5S0mTSLbzkRvdG6TYnvE71Q%253D%253D)
 
 
 
