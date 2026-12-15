@@ -13,3 +13,5 @@ Capacitor selection: https://www.ti.com/lit/an/slta055/slta055.pdf
 Decoupling Info (Use X7R Caps): https://www.analog.com/media/en/training-seminars/tutorials/MT-101.pdf
 
 Dead Time: https://www.vishay.com/docs/49932/49932.pdf
+
+Ground Planes: https://www.ti.com/lit/an/slyt512/slyt512.pdf
