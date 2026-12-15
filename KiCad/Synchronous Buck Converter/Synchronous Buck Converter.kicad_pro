@@ -211,6 +211,7 @@
       ],
       "track_widths": [
         0.0,
+        0.635,
         1.27
       ],
       "tuning_pattern_settings": {
@@ -735,7 +736,7 @@
         "uuid": "a7afe01c-2344-4a2f-a1c8-1d091311a313"
       }
     ],
-    "used_designators": "L1,#PWR1-18,Q1-2,C1-4,Cout2,R1-12,Rsense2,V1,IC1-3,Cca_dec1,J1-3,D1-2,NT1",
+    "used_designators": "L1,#PWR1-18,Q1-2,C1-4,Cout2,R1-12,Rsense2,V1,IC1-3,Cca_dec1,J1-4,D1-2,NT1",
     "variants": []
   },
   "sheets": [

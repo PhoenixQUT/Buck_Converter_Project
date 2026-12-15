@@ -671,7 +671,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "15-LIB_67996-208HLF_8Pin_Header:67996-208HLF"
+		(symbol "15-LIB_TSW-106-14-S-S_6Pin_Header:TSW-106-14-S-S"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -688,7 +688,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "67996-208HLF"
+			(property "Value" "TSW-106-14-S-S"
 				(at 16.51 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -699,7 +699,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "HDRV8W67P254_2X4_1016X483X858P"
+			(property "Footprint" "TSW-106-XX-YY-S"
 				(at 16.51 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -711,7 +711,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/TSW-106-14-S-S.pdf"
 				(at 16.51 -194.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -723,7 +723,7 @@
 					(justify left top)
 				)
 			)
-			(property "Description" "BergStik<sup>&reg;</sup>, Board to Board connector, Unshrouded vertical header, Through Hole, Double Row, 8 Positions, 2.54 mm (0.100in) Pitch"
+			(property "Description" "6 Position, Single Row, Classic PCB Header Strips, 0.100&quot; pitch"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -734,7 +734,7 @@
 					)
 				)
 			)
-			(property "Height" "8.58"
+			(property "Height" ""
 				(at 16.51 -394.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -746,7 +746,7 @@
 					(justify left top)
 				)
 			)
-			(property "Mouser Part Number" ""
+			(property "Mouser Part Number" "200-TSW10614SS"
 				(at 16.51 -494.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -758,7 +758,7 @@
 					(justify left top)
 				)
 			)
-			(property "Mouser Price/Stock" ""
+			(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=200-TSW10614SS"
 				(at 16.51 -594.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -770,7 +770,7 @@
 					(justify left top)
 				)
 			)
-			(property "Manufacturer_Name" "Amphenol Communications Solutions"
+			(property "Manufacturer_Name" "SAMTEC"
 				(at 16.51 -694.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -782,7 +782,7 @@
 					(justify left top)
 				)
 			)
-			(property "Manufacturer_Part_Number" "67996-208HLF"
+			(property "Manufacturer_Part_Number" "TSW-106-14-S-S"
 				(at 16.51 -794.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -794,10 +794,10 @@
 					(justify left top)
 				)
 			)
-			(symbol "67996-208HLF_1_1"
+			(symbol "TSW-106-14-S-S_1_1"
 				(rectangle
 					(start 5.08 2.54)
-					(end 15.24 -10.16)
+					(end 15.24 -15.24)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -825,7 +825,7 @@
 					)
 				)
 				(pin passive line
-					(at 20.32 0 180)
+					(at 0 -2.54 0)
 					(length 5.08)
 					(name "2"
 						(effects
@@ -843,7 +843,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -2.54 0)
+					(at 0 -5.08 0)
 					(length 5.08)
 					(name "3"
 						(effects
@@ -861,7 +861,7 @@
 					)
 				)
 				(pin passive line
-					(at 20.32 -2.54 180)
+					(at 0 -7.62 0)
 					(length 5.08)
 					(name "4"
 						(effects
@@ -879,7 +879,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 0)
+					(at 0 -10.16 0)
 					(length 5.08)
 					(name "5"
 						(effects
@@ -897,7 +897,7 @@
 					)
 				)
 				(pin passive line
-					(at 20.32 -5.08 180)
+					(at 0 -12.7 0)
 					(length 5.08)
 					(name "6"
 						(effects
@@ -907,42 +907,6 @@
 						)
 					)
 					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 0)
-					(length 5.08)
-					(name "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 20.32 -7.62 180)
-					(length 5.08)
-					(name "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1153,6 +1117,180 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "19LIB_TSW-102-14-S-S_2Pin_Header:TSW-102-14-S-S"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 16.51 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "TSW-102-14-S-S"
+				(at 16.51 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "TSW-102-XX-YY-S"
+				(at 16.51 -94.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" ""
+				(at 16.51 -194.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "2 Position, Single Row, Classic PCB Header Strips, 0.100&quot; pitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" ""
+				(at 16.51 -394.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "200-TSW10214SS"
+				(at 16.51 -494.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/TSW-102-14-S-S?qs=rU5fayqh%252BE3qNqbUkiBtow%3D%3D"
+				(at 16.51 -594.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "SAMTEC"
+				(at 16.51 -694.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "TSW-102-14-S-S"
+				(at 16.51 -794.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "TSW-102-14-S-S_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 15.24 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2998,9 +3136,9 @@
 		)
 		(uuid "15bbb518-6670-4f1e-9adb-c91615421f47")
 	)
-	(text "Header Connections\n1 - ADC Input 1\n2 - ADC Input 2\n3 - ADC Input 3\n4 - ADC Input 4\n5 - PWM Low MOSFET (Q2) Signal\n6 - PWM High MOSFET (Q1) Signal\n7 - MCU Ground Reference\n8 - MCU 3.3V Reference"
+	(text "8Pin\n1 - MCU 3.3V Reference\n2 - ADC Input 1\n3 - ADC Input 2\n4 - ADC Input 3\n5 - ADC Input 4\n6 - MCU Ground Reference\n\n2Pin\n1- Low Side MOSFET (Q2) PWM\n2 - High Side MOSFET (Q1) PWM\n"
 		(exclude_from_sim no)
-		(at 285.242 209.042 0)
+		(at 276.352 216.154 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3275,16 +3413,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 213.36) (xy 259.08 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "031fba3a-5d4a-4fc1-90bb-9907c3ae7bb1")
-	)
-	(wire
-		(pts
 			(xy 43.18 53.34) (xy 43.18 63.5)
 		)
 		(stroke
@@ -3342,6 +3470,26 @@
 			(type default)
 		)
 		(uuid "11b98054-001c-4450-acc6-bbc22d21542a")
+	)
+	(wire
+		(pts
+			(xy 218.44 217.17) (xy 223.52 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "125bdab3-4155-4a3a-ab10-02e9bc9457db")
+	)
+	(wire
+		(pts
+			(xy 217.17 241.3) (xy 223.52 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c204337-0e44-4469-9e87-5f3281081fa5")
 	)
 	(wire
 		(pts
@@ -3675,6 +3823,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 212.09) (xy 223.52 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53cab8a0-a2f2-4e59-9383-a90a5ddd26e5")
+	)
+	(wire
+		(pts
 			(xy 41.91 232.41) (xy 41.91 227.33)
 		)
 		(stroke
@@ -3765,13 +3923,13 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 210.82) (xy 227.33 210.82)
+			(xy 218.44 207.01) (xy 218.44 209.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "63a82303-5877-4aae-b80f-0dcfa517e5da")
+		(uuid "678d4ca6-df9b-4666-aee5-8454a5e64aae")
 	)
 	(wire
 		(pts
@@ -3805,6 +3963,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 209.55) (xy 218.44 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7274c582-6d6c-412a-b98d-d9bd611496b8")
+	)
+	(wire
+		(pts
 			(xy 138.43 146.05) (xy 116.84 146.05)
 		)
 		(stroke
@@ -3832,6 +4000,16 @@
 			(type default)
 		)
 		(uuid "780885c7-9ec5-49e7-a029-d2e94e78e184")
+	)
+	(wire
+		(pts
+			(xy 218.44 222.25) (xy 223.52 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c1deea8-8fad-46ff-9481-68e74733fb83")
 	)
 	(wire
 		(pts
@@ -3965,16 +4143,6 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 205.74) (xy 227.33 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ef738e8-6ab6-489c-a228-d347fee69603")
-	)
-	(wire
-		(pts
 			(xy 95.25 78.74) (xy 95.25 82.55)
 		)
 		(stroke
@@ -4055,16 +4223,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 213.36) (xy 224.79 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ccccf7a-3889-43b9-a522-a946cff3175d")
-	)
-	(wire
-		(pts
 			(xy 81.28 219.71) (xy 90.17 219.71)
 		)
 		(stroke
@@ -4115,26 +4273,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 205.74) (xy 255.27 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6a5b36c-efcf-4919-977a-8311d6967e03")
-	)
-	(wire
-		(pts
-			(xy 259.08 210.82) (xy 259.08 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8dd0acf-49df-4640-bce3-6a1bc363226d")
-	)
-	(wire
-		(pts
 			(xy 231.14 165.1) (xy 231.14 166.37)
 		)
 		(stroke
@@ -4152,16 +4290,6 @@
 			(type default)
 		)
 		(uuid "ab2b3cf3-02ae-4f76-a1b2-c463a0556963")
-	)
-	(wire
-		(pts
-			(xy 224.79 213.36) (xy 227.33 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abdcc4ab-2254-4bb0-a351-c992a09f7974")
 	)
 	(wire
 		(pts
@@ -4295,16 +4423,6 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 208.28) (xy 227.33 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be6936af-b7b1-4417-9785-5c95b9404eeb")
-	)
-	(wire
-		(pts
 			(xy 237.49 54.61) (xy 238.76 54.61)
 		)
 		(stroke
@@ -4342,6 +4460,16 @@
 			(type default)
 		)
 		(uuid "c616fd5b-aea6-4fbc-9ab1-18e6f3f89cdb")
+	)
+	(wire
+		(pts
+			(xy 218.44 214.63) (xy 223.52 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8a24aee-72e2-495c-8ae8-2bd655b6cd0d")
 	)
 	(wire
 		(pts
@@ -4392,16 +4520,6 @@
 			(type default)
 		)
 		(uuid "d0d36d51-0d64-4571-84f9-5295c650af5a")
-	)
-	(wire
-		(pts
-			(xy 247.65 208.28) (xy 255.27 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d16f690a-7bbd-45b8-baf9-006c4ee2b02d")
 	)
 	(wire
 		(pts
@@ -4472,16 +4590,6 @@
 			(type default)
 		)
 		(uuid "e8f64a43-e74b-4976-878b-ba0ef28ad147")
-	)
-	(wire
-		(pts
-			(xy 247.65 210.82) (xy 255.27 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e968449b-1b28-4d8d-8967-57e5755b3979")
 	)
 	(wire
 		(pts
@@ -4735,6 +4843,26 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 219.71) (xy 223.52 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdc9bde2-0cf2-4311-bf97-ebdf13966810")
+	)
+	(wire
+		(pts
+			(xy 217.17 238.76) (xy 223.52 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe4c02d6-ed68-4da7-a847-09a67e18fd00")
+	)
+	(wire
+		(pts
 			(xy 132.08 151.13) (xy 132.08 157.48)
 		)
 		(stroke
@@ -4742,6 +4870,16 @@
 			(type default)
 		)
 		(uuid "ff1ee0b9-6a2e-42d7-8d29-e8a06dbd3a2f")
+	)
+	(wire
+		(pts
+			(xy 218.44 224.79) (xy 218.44 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff589c99-cc69-4664-95cc-61af2928f0af")
 	)
 	(label "adc1"
 		(at 237.49 156.21 180)
@@ -4764,12 +4902,12 @@
 		(uuid "01514bc7-eb89-440d-b893-04a5e166dd07")
 	)
 	(label "adc2"
-		(at 255.27 205.74 180)
+		(at 218.44 214.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "073c49f6-7357-4e64-9b82-ea4f25491d2d")
 	)
@@ -4784,12 +4922,12 @@
 		(uuid "1c385856-adad-42ae-b3b0-a3dd49cac17c")
 	)
 	(label "adc4"
-		(at 255.27 208.28 180)
+		(at 218.44 219.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "2673136b-370a-4385-8d6a-c5f9fa91f221")
 	)
@@ -4884,7 +5022,7 @@
 		(uuid "45505bbd-62c9-4bc4-a22c-bd50630661cd")
 	)
 	(label "adc3"
-		(at 219.71 208.28 0)
+		(at 218.44 217.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4944,7 +5082,7 @@
 		(uuid "66a4f09c-fa7c-4c36-8560-7dee4e96ab48")
 	)
 	(label "PWM_N"
-		(at 219.71 210.82 0)
+		(at 217.17 238.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5184,7 +5322,7 @@
 		(uuid "e2cc24e0-4d68-4726-8f8a-b7abd914a242")
 	)
 	(label "adc1"
-		(at 219.71 205.74 0)
+		(at 218.44 212.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5214,12 +5352,12 @@
 		(uuid "f0383e7f-f6e2-4a62-9bbd-ff8072051e37")
 	)
 	(label "PWM_P"
-		(at 255.27 210.82 180)
+		(at 217.17 241.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "f8a8a564-731e-4179-845a-d09e2f11534a")
 	)
@@ -5466,166 +5604,6 @@
 			(project "Synchronous Buck Converter"
 				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "15-LIB_67996-208HLF_8Pin_Header:67996-208HLF")
-		(at 227.33 205.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0c721ef3-5d55-428a-8f4f-7e58659e2314")
-		(property "Reference" "J3"
-			(at 237.49 198.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "67996-208HLF"
-			(at 237.49 200.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Buck Converter Footprints:15-LIB_67996-208HLF_8Pin_Header"
-			(at 243.84 300.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" ""
-			(at 243.84 400.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "BergStik<sup>&reg;</sup>, Board to Board connector, Unshrouded vertical header, Through Hole, Double Row, 8 Positions, 2.54 mm (0.100in) Pitch"
-			(at 227.33 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "8.58"
-			(at 243.84 600.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 243.84 700.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 243.84 800.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Amphenol Communications Solutions"
-			(at 243.84 900.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "67996-208HLF"
-			(at 243.84 1000.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "4"
-			(uuid "d2cacc1b-773a-43c9-8580-dfbc844d2798")
-		)
-		(pin "1"
-			(uuid "e8b5969f-6682-467c-b38b-25d73fbb48db")
-		)
-		(pin "5"
-			(uuid "b98f97bc-a984-4880-b7a6-91800ad31ddd")
-		)
-		(pin "7"
-			(uuid "4a42e444-76e2-4cc0-9770-af2abd665b67")
-		)
-		(pin "2"
-			(uuid "9638f023-8c7d-4354-b83f-2b29d0e393ab")
-		)
-		(pin "3"
-			(uuid "5c896cba-bcaf-49fb-80aa-51467db3cada")
-		)
-		(pin "8"
-			(uuid "ee879116-1a17-4ce3-8ae8-925a573faa6f")
-		)
-		(pin "6"
-			(uuid "f776f3d5-85e1-407e-83c8-b5680bd23dc9")
-		)
-		(instances
-			(project "Synchronous Buck Converter"
-				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
-					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -6715,6 +6693,150 @@
 		)
 	)
 	(symbol
+		(lib_id "19LIB_TSW-102-14-S-S_2Pin_Header:TSW-102-14-S-S")
+		(at 223.52 238.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "327b2e82-57c3-4c30-b231-068236f6c715")
+		(property "Reference" "J4"
+			(at 240.03 238.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TSW-102-14-S-S"
+			(at 240.03 241.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Buck Converter Footprints:19LIB_TSW-102-14-S-S_2Pin_Header"
+			(at 240.03 333.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 433.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "2 Position, Single Row, Classic PCB Header Strips, 0.100&quot; pitch"
+			(at 223.52 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 240.03 633.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "200-TSW10214SS"
+			(at 240.03 733.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/TSW-102-14-S-S?qs=rU5fayqh%252BE3qNqbUkiBtow%3D%3D"
+			(at 240.03 833.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at 240.03 933.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TSW-102-14-S-S"
+			(at 240.03 1033.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "66b57c7e-c1b5-4f60-bbcd-d75f7b34d361")
+		)
+		(pin "2"
+			(uuid "20b083e0-5c56-4bca-aea1-5b18588b95b2")
+		)
+		(instances
+			(project "Synchronous Buck Converter"
+				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 41.91 156.21 0)
 		(unit 1)
@@ -7033,6 +7155,162 @@
 		)
 	)
 	(symbol
+		(lib_id "15-LIB_TSW-106-14-S-S_6Pin_Header:TSW-106-14-S-S")
+		(at 223.52 209.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e631ece-673a-4892-ac81-98ecce1b387a")
+		(property "Reference" "J3"
+			(at 240.03 214.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TSW-106-14-S-S"
+			(at 240.03 217.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Buck Converter Footprints:15-LIB_TSW-106-14-S-S_6Pin_Header"
+			(at 240.03 304.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/TSW-106-14-S-S.pdf"
+			(at 240.03 404.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "6 Position, Single Row, Classic PCB Header Strips, 0.100&quot; pitch"
+			(at 223.52 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 240.03 604.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "200-TSW10614SS"
+			(at 240.03 704.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=200-TSW10614SS"
+			(at 240.03 804.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at 240.03 904.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TSW-106-14-S-S"
+			(at 240.03 1004.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "4"
+			(uuid "d4ad9830-b1fc-4742-b890-7bb68b521d3d")
+		)
+		(pin "3"
+			(uuid "88492bf1-1521-4da9-90e1-e49969861fec")
+		)
+		(pin "2"
+			(uuid "52d60970-1952-4cab-ac41-176add006fda")
+		)
+		(pin "5"
+			(uuid "2a8b5843-5df5-4da3-a034-c30352219ef5")
+		)
+		(pin "1"
+			(uuid "b07732c0-8b6b-4171-b260-32379486e97a")
+		)
+		(pin "6"
+			(uuid "e2dc9fd5-477e-407b-84d6-f5b73582c7f4")
+		)
+		(instances
+			(project "Synchronous Buck Converter"
+				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 318.77 63.5 0)
 		(unit 1)
@@ -7194,7 +7472,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 259.08 210.82 0)
+		(at 218.44 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7205,7 +7483,7 @@
 		(fields_autoplaced yes)
 		(uuid "56f12e73-76a8-4eae-bb45-e5e2bfa45d42")
 		(property "Reference" "#PWR06"
-			(at 259.08 214.63 0)
+			(at 218.44 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7216,7 +7494,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 259.08 205.74 0)
+			(at 218.44 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7226,7 +7504,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 259.08 210.82 0)
+			(at 218.44 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7237,7 +7515,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 210.82 0)
+			(at 218.44 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7248,7 +7526,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 259.08 210.82 0)
+			(at 218.44 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8108,7 +8386,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 224.79 217.17 0)
+		(at 218.44 224.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8119,7 +8397,7 @@
 		(fields_autoplaced yes)
 		(uuid "9d60e9e0-7755-4076-88d5-6e79062e8538")
 		(property "Reference" "#PWR012"
-			(at 224.79 223.52 0)
+			(at 218.44 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8130,7 +8408,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 224.79 222.25 0)
+			(at 218.44 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8140,7 +8418,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 224.79 217.17 0)
+			(at 218.44 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8151,7 +8429,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 224.79 217.17 0)
+			(at 218.44 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8162,7 +8440,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 224.79 217.17 0)
+			(at 218.44 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

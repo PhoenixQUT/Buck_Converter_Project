@@ -54,13 +54,15 @@ Op-amp - [LF353P](https://au.mouser.com/en/ProductDetail/Texas-Instruments/LF353
 
 2x Screw Mounts - [39380-0102](https://au.mouser.com/en/ProductDetail/Molex/39380-0102?qs=sGAEpiMZZMvPvGwLNS671xHdCKoyX3kEBtLywtcixNk%253D)
 
-8 Pin Header - [67996-208HLF](https://au.mouser.com/en/ProductDetail/Amphenol-FCI/67996-208HLF?qs=zh4O8xspOuzBGfCscc1jQA%253D%253D)
+6 Pin Header (ADC Connections) - [TSW-106-14-S-S](https://au.mouser.com/en/ProductDetail/Samtec/TSW-106-14-S-S?qs=rU5fayqh%25252BE1wgGuaKkfEwQ%253D%253D)
 
 2x 0.23V Schottky Diodes - [1SS384TE85LF](https://au.mouser.com/en/ProductDetail/Toshiba/1SS384TE85LF?qs=3kEcuH7qFhcYSVeDNmL3eg%253D%253D)
 
 4x ADC Filter (C0G Ceramic) Caps - [K821J15C0GF5TL2](https://au.mouser.com/en/ProductDetail/Vishay-BC-Components/K821J15C0GF5TL2?qs=ZjM2s42DDyYMfkjfFz4AlA%253D%253D)
 
 8x 510Ohm ADC Filter (Metal Film) Resistors - [MBB0207VC5100FCT00](https://au.mouser.com/en/ProductDetail/Vishay/MBB0207VC5100FCT00?qs=sGAEpiMZZMsPqMdJzcrNwnu7zgZRIOF5S0mTSLbzkRvdG6TYnvE71Q%253D%253D)
+
+2 Pin Header (PWM) - [TSW-102-14-S-S](https://au.mouser.com/en/ProductDetail/Samtec/TSW-102-14-S-S?qs=rU5fayqh%25252BE3qNqbUkiBtow%253D%253D)
 
 
 
