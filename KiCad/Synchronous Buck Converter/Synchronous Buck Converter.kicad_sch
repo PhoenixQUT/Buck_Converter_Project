@@ -6781,7 +6781,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b355")
+			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b356")
 		)
 		(instances
 			(project "Synchronous Buck Converter"
@@ -6941,7 +6941,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b355")
+			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b357")
 		)
 		(instances
 			(project "Synchronous Buck Converter"
@@ -7337,7 +7337,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b355")
+			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b358")
 		)
 		(instances
 			(project "Synchronous Buck Converter"
@@ -7819,7 +7819,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b355")
+			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b359")
 		)
 		(instances
 			(project "Synchronous Buck Converter"
@@ -8173,7 +8173,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b355")
+			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b35a")
 		)
 		(instances
 			(project "Synchronous Buck Converter"
@@ -8771,7 +8771,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b355")
+			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b35b")
 		)
 		(instances
 			(project "Synchronous Buck Converter"
@@ -9171,7 +9171,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b355")
+			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b35c")
 		)
 		(instances
 			(project "Synchronous Buck Converter"
@@ -9329,7 +9329,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b355")
+			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b35d")
 		)
 		(instances
 			(project "Synchronous Buck Converter"
@@ -9407,7 +9407,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b355")
+			(uuid "1a2ababd-f2ca-468b-8745-42d25f00b35e")
 		)
 		(instances
 			(project "Synchronous Buck Converter"
