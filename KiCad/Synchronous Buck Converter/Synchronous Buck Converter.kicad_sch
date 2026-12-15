@@ -5359,7 +5359,7 @@
 		)
 		(uuid "42e5ac34-3164-42f5-a816-17018cf49e9c")
 	)
-	(label "Vout+"
+	(label "Vout"
 		(at 138.43 238.76 0)
 		(effects
 			(font
@@ -5369,7 +5369,7 @@
 		)
 		(uuid "44afce4c-469e-4416-8d64-b2e04151910e")
 	)
-	(label "Vin+"
+	(label "Vin"
 		(at 228.6 77.47 0)
 		(effects
 			(font
@@ -5599,7 +5599,7 @@
 		)
 		(uuid "c48daa2b-2b5f-470f-a5b2-a29905af2266")
 	)
-	(label "Vout+"
+	(label "Vout"
 		(at 316.23 77.47 180)
 		(effects
 			(font
@@ -5619,7 +5619,7 @@
 		)
 		(uuid "d5786c53-bc08-4f30-ac0e-92eae4c418b9")
 	)
-	(label "Vin+"
+	(label "Vin"
 		(at 138.43 219.71 0)
 		(effects
 			(font
@@ -5919,7 +5919,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Rect_L4.6mm_W3.8mm_P2.50mm_MKS02_FKP02"
 			(at 152.4 150.1648 0)
 			(hide yes)
 			(show_name no)
@@ -6481,7 +6481,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
 			(at 314.452 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -7078,7 +7078,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Rect_L4.6mm_W4.6mm_P2.50mm_MKS02_FKP02"
 			(at 60.96 228.2952 0)
 			(hide yes)
 			(show_name no)
@@ -7201,84 +7201,6 @@
 			(project "Synchronous Buck Converter"
 				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND1")
-		(at 228.6 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "294da94a-f5e9-49d2-b41a-1a94a443901c")
-		(property "Reference" "#PWR09"
-			(at 228.6 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND1"
-			(at 228.6 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
-			(at 228.6 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7a678ccd-6ca2-4a33-bc7c-99d6696aa12d")
-		)
-		(instances
-			(project "Synchronous Buck Converter"
-				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
-					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -7718,7 +7640,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 314.452 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -8001,6 +7923,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND2")
+		(at 228.6 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58b176f5-f102-4d7d-bc23-09d1d6713db7")
+		(property "Reference" "#PWR09"
+			(at 228.6 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND2"
+			(at 228.6 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND2\" , ground"
+			(at 228.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22527c57-22a0-4fe4-bbff-157f965364a0")
+		)
+		(instances
+			(project "Synchronous Buck Converter"
+				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND3")
 		(at 173.99 175.26 0)
 		(unit 1)
@@ -8112,7 +8112,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Rect_L4.6mm_W4.6mm_P2.50mm_MKS02_FKP02"
 			(at 115.2652 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -8274,7 +8274,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Rect_L4.6mm_W4.6mm_P2.50mm_MKS02_FKP02"
 			(at 59.69 153.3652 0)
 			(hide yes)
 			(show_name no)
@@ -8642,6 +8642,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND2")
+		(at 316.23 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "80cdbbd2-1a60-4810-a972-adb94408ddac")
+		(property "Reference" "#PWR010"
+			(at 316.23 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND2"
+			(at 316.23 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 316.23 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND2\" , ground"
+			(at 316.23 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca5761cb-e54f-4846-bd9a-16f178dd9e93")
+		)
+		(instances
+			(project "Synchronous Buck Converter"
+				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 326.39 176.53 90)
 		(unit 1)
@@ -8716,84 +8794,6 @@
 			(project "Synchronous Buck Converter"
 				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
 					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND1")
-		(at 316.23 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "89afc535-dba6-43bd-9015-3f5dad80f830")
-		(property "Reference" "#PWR010"
-			(at 316.23 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND1"
-			(at 316.23 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 316.23 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 316.23 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
-			(at 316.23 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ed141d4-4045-4269-98a8-4cef314454c0")
-		)
-		(instances
-			(project "Synchronous Buck Converter"
-				(path "/a7afe01c-2344-4a2f-a1c8-1d091311a313"
-					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -9227,7 +9227,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
 			(at 226.822 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -9791,7 +9791,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 226.822 82.55 90)
 			(hide yes)
 			(show_name no)
