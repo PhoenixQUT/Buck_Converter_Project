@@ -4226,7 +4226,7 @@
 			(uuid "8ad01880-f1b5-421d-8725-9fe7c65f9949")
 		)
 		(embedded_fonts no)
-		(model "67996-208HLF.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/15-LIB_67996-208HLF_8Pin_Header.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7621,15 +7621,15 @@
 			(uuid "e118b4b1-a530-4253-b134-994d75883607")
 		)
 		(embedded_fonts no)
-		(model "39380-0102.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/14-LIB_39380-0102_Screw_Mount.stp"
 			(offset
-				(xyz 3.170000029 -1.190000039 -0.1500000037)
+				(xyz 3.17 -1.17 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)

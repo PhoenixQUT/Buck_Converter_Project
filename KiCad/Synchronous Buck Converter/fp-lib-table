@@ -1,4 +1,7 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "Buck Converter Footprints") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Footprints") (options "") (descr ""))
+	(lib (name "Footprints") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Footprints.pretty") (options "") (descr ""))
+	(lib (name "Footprints") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Footprints.pretty") (options "") (descr ""))
+	(lib (name "Footprints") (type "KiCad") (uri "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/Footprints.pretty") (options "") (descr ""))
 )

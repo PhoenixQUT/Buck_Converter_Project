@@ -1,30 +1,177 @@
-(module "CSD19536KTTT" (layer F.Cu)
-  (descr "KTT-(R-PSFM-G3)")
-  (tags "MOSFET (N-Channel)")
-  (attr smd)
-  (fp_text reference Q** (at 4.196 -0.025) (layer F.SilkS)
-    (effects (font (size 1.27 1.27) (thickness 0.254)))
-  )
-  (fp_text user %R (at 4.196 -0.025) (layer F.Fab)
-    (effects (font (size 1.27 1.27) (thickness 0.254)))
-  )
-  (fp_text value "CSD19536KTTT" (at 4.196 -0.025) (layer F.SilkS) hide
-    (effects (font (size 1.27 1.27) (thickness 0.254)))
-  )
-  (fp_line (start 0 -5.08) (end 9.15 -5.08) (layer F.Fab) (width 0.2))
-  (fp_line (start 9.15 -5.08) (end 9.15 5.08) (layer F.Fab) (width 0.2))
-  (fp_line (start 9.15 5.08) (end 0 5.08) (layer F.Fab) (width 0.2))
-  (fp_line (start 0 5.08) (end 0 -5.08) (layer F.Fab) (width 0.2))
-  (fp_line (start 0 -5.08) (end 9.15 -5.08) (layer F.SilkS) (width 0.2))
-  (fp_line (start 9.15 -5.08) (end 9.15 5.08) (layer F.SilkS) (width 0.2))
-  (fp_line (start 9.15 5.08) (end 0 5.08) (layer F.SilkS) (width 0.2))
-  (fp_circle (center 14.814 2.587) (end 14.814 2.66922) (layer F.SilkS) (width 0.2))
-  (pad 1 smd rect (at 12 2.54 90) (size 1.05 3.82) (layers F.Cu F.Paste F.Mask))
-  (pad 2 smd rect (at 1.7 0 0) (size 7.48 8.55) (layers F.Cu F.Paste F.Mask))
-  (pad 3 smd rect (at 12 -2.54 90) (size 1.05 3.82) (layers F.Cu F.Paste F.Mask))
-  (model CSD18511KTT.stp
-    (at (xyz 0.15748031496063 0 0.046456690848343))
-    (scale (xyz 1 1 1))
-    (rotate (xyz -90 0 -90))
-  )
+(footprint "4-LIB_CSD18511KTT_MOSFET"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "KTT-(R-PSFM-G3)")
+	(tags "MOSFET (N-Channel)")
+	(property "Reference" "Q**"
+		(at 4.196 -0.025 0)
+		(layer "F.SilkS")
+		(uuid "93d67c8b-91b6-46dd-bb3b-75ec3c68520d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "CSD19536KTTT"
+		(at 4.196 -0.025 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b3d2dbde-adc7-41d5-ad1d-cc169438a819")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "213daa86-5a3b-4429-9362-997330a8cec7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e36d3bb-e604-42f2-b2e8-6154342d95a0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -5.08)
+		(end 9.15 -5.08)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "30f5597a-b1f1-45c4-b7db-963df9291e72")
+	)
+	(fp_line
+		(start 9.15 -5.08)
+		(end 9.15 5.08)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d253f3b3-963d-4c44-849d-ef22ececbf72")
+	)
+	(fp_line
+		(start 9.15 5.08)
+		(end 0 5.08)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c922e038-6bd0-45a5-996d-afb4729f5a62")
+	)
+	(fp_circle
+		(center 14.814 2.587)
+		(end 14.814 2.66922)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a4c2d47f-ebb3-4fb6-b625-0f61aea1581e")
+	)
+	(fp_line
+		(start 0 -5.08)
+		(end 9.15 -5.08)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1d036dc4-9f52-4fc5-b5eb-8a476468fef5")
+	)
+	(fp_line
+		(start 0 5.08)
+		(end 0 -5.08)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3e49d711-3ad2-4bc3-b6a4-7d8cddfbfc51")
+	)
+	(fp_line
+		(start 9.15 -5.08)
+		(end 9.15 5.08)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2bbca218-f14d-493e-b4a4-0abfca4f2b46")
+	)
+	(fp_line
+		(start 9.15 5.08)
+		(end 0 5.08)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d8bdd266-d489-4cfd-930c-d5d2107606ec")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 4.196 -0.025 0)
+		(layer "F.Fab")
+		(uuid "83ec443f-8808-4be4-9e31-4ceecf385515")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 12 2.54 90)
+		(size 1.05 3.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fcad9706-b35f-4e03-a462-de08637d9293")
+	)
+	(pad "2" smd rect
+		(at 1.7 0)
+		(size 7.48 8.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d2a5f805-4ee1-462d-abba-ba4fc84c9a25")
+	)
+	(pad "3" smd rect
+		(at 12 -2.54 90)
+		(size 1.05 3.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bee86640-f90a-485e-9fd9-b5f46a260d4b")
+	)
+	(embedded_fonts no)
+	(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/4-LIB_CSD18511KTT_MOSFET.stp"
+		(offset
+			(xyz 4.5 0 1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -90)
+		)
+	)
 )

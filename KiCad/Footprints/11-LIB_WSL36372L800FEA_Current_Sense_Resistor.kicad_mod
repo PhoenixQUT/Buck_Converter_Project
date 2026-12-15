@@ -1,33 +1,202 @@
-(module "WSL36372L800FEA" (layer F.Cu)
-  (descr "WSL3637 0.01 ohm")
-  (tags "Resistor")
-  (attr smd)
-  (fp_text reference R** (at 0.000 -0) (layer F.SilkS)
-    (effects (font (size 1.27 1.27) (thickness 0.254)))
-  )
-  (fp_text user %R (at 0.000 -0) (layer F.Fab)
-    (effects (font (size 1.27 1.27) (thickness 0.254)))
-  )
-  (fp_text value "WSL36372L800FEA" (at 0.000 -0) (layer F.SilkS) hide
-    (effects (font (size 1.27 1.27) (thickness 0.254)))
-  )
-  (fp_line (start -4.57 -4.7) (end 4.57 -4.7) (layer F.Fab) (width 0.1))
-  (fp_line (start 4.57 -4.7) (end 4.57 4.7) (layer F.Fab) (width 0.1))
-  (fp_line (start 4.57 4.7) (end -4.57 4.7) (layer F.Fab) (width 0.1))
-  (fp_line (start -4.57 4.7) (end -4.57 -4.7) (layer F.Fab) (width 0.1))
-  (fp_line (start -6.21 -5.955) (end 6.21 -5.955) (layer F.CrtYd) (width 0.1))
-  (fp_line (start 6.21 -5.955) (end 6.21 5.955) (layer F.CrtYd) (width 0.1))
-  (fp_line (start 6.21 5.955) (end -6.21 5.955) (layer F.CrtYd) (width 0.1))
-  (fp_line (start -6.21 5.955) (end -6.21 -5.955) (layer F.CrtYd) (width 0.1))
-  (fp_line (start -0.6 -4.7) (end 0.6 -4.7) (layer F.SilkS) (width 0.2))
-  (fp_line (start -0.6 4.7) (end 0.6 4.7) (layer F.SilkS) (width 0.2))
-  (pad 1 smd rect (at -3.075 1.145 0) (size 4.270 7.620) (layers F.Cu F.Paste F.Mask))
-  (pad 2 smd rect (at 3.075 1.145 0) (size 4.270 7.620) (layers F.Cu F.Paste F.Mask))
-  (pad 3 smd rect (at 3.075 -4.115 90) (size 1.680 4.270) (layers F.Cu F.Paste F.Mask))
-  (pad 4 smd rect (at -3.075 -4.115 90) (size 1.680 4.270) (layers F.Cu F.Paste F.Mask))
-  (model WSL36372L800FEA.stp
-    (at (xyz 0 0.18503936256949 0))
-    (scale (xyz 1 1 1))
-    (rotate (xyz -90 0 0))
-  )
+(footprint "11-LIB_WSL36372L800FEA_Current_Sense_Resistor"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "WSL3637 0.01 ohm")
+	(tags "Resistor")
+	(property "Reference" "R**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "51403246-ee70-4265-83f9-d47ef9350d8c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "WSL36372L800FEA"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d6ebd2f4-bcd6-4909-960d-55514acc3f0d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4395843b-6ace-4390-a1a2-1e9b65e68f16")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af5c37c4-e3c5-441c-8f5f-f015ee278ae8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.6 -4.7)
+		(end 0.6 -4.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3f43a375-8bf0-434e-b24f-7803b5d9668b")
+	)
+	(fp_line
+		(start -0.6 4.7)
+		(end 0.6 4.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b9ffb51-2bd2-426c-ab3b-2d6d2a42e9b3")
+	)
+	(fp_line
+		(start -6.21 -5.955)
+		(end 6.21 -5.955)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "96dbba15-5456-4c90-9dfd-ce929e0a0c36")
+	)
+	(fp_line
+		(start -6.21 5.955)
+		(end -6.21 -5.955)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6b15e24c-92fa-4e0b-ace8-4835b8db9c81")
+	)
+	(fp_line
+		(start 6.21 -5.955)
+		(end 6.21 5.955)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5b7739c1-d204-4bfd-a158-b06b63696031")
+	)
+	(fp_line
+		(start 6.21 5.955)
+		(end -6.21 5.955)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9454108e-e96c-46b7-b8f8-9850447007b0")
+	)
+	(fp_line
+		(start -4.57 -4.7)
+		(end 4.57 -4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9423a307-8747-4186-9b61-e40b32af1cd7")
+	)
+	(fp_line
+		(start -4.57 4.7)
+		(end -4.57 -4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9f9cec9f-bb35-4973-b67c-bab217113866")
+	)
+	(fp_line
+		(start 4.57 -4.7)
+		(end 4.57 4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a29ee6ad-e63c-4d07-a962-004601d38232")
+	)
+	(fp_line
+		(start 4.57 4.7)
+		(end -4.57 4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1be48d22-2c12-478d-9bf6-ef51209711f9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "e8e4dc78-7f4a-4521-9805-91cc75116adc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.075 1.145)
+		(size 4.27 7.62)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8b99a6e9-1254-4ef4-a07e-7519b9f6d6f6")
+	)
+	(pad "2" smd rect
+		(at 3.075 1.145)
+		(size 4.27 7.62)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "35aa531a-0b99-4b5f-bf37-ec999afa5fbc")
+	)
+	(pad "3" smd rect
+		(at 3.075 -4.115 90)
+		(size 1.68 4.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c86b0ab8-bec0-473f-96ab-2c08f5d74640")
+	)
+	(pad "4" smd rect
+		(at -3.075 -4.115 90)
+		(size 1.68 4.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "98b19172-de10-4ed4-9c0a-7b2380ac19de")
+	)
+	(embedded_fonts no)
+	(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/11-LIB_WSL36372L800FEA_Current_Sense_Resistor.stp"
+		(offset
+			(xyz 0 4.75 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
 )
