@@ -153,12 +153,6 @@
 		(path "/bb02caff-5b25-40ae-9d36-f84e5f0e116d")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -333,12 +327,6 @@
 		(path "/6877aaf4-e092-4937-bfce-4c1a8b518e3d")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -521,7 +509,7 @@
 			(uuid "189c099c-1a31-427a-9a63-c8dd34833e6a")
 		)
 		(embedded_fonts no)
-		(model "74437529203220.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/5-LIB_74437529203220_Inductor.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -599,12 +587,6 @@
 		(path "/f9394488-baa6-4183-8a02-3178dde46169")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -790,12 +772,6 @@
 		(path "/af6b75f4-82ba-4497-9294-d1dd2acda601")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -970,12 +946,6 @@
 		(path "/0399ddf8-f4eb-4693-8c50-af0701350354")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1188,12 +1158,6 @@
 		(path "/9696f956-2452-4c03-8945-ea947b09034f")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1" "3")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1316,15 +1280,15 @@
 			(uuid "a2b5a154-8d79-45a4-bb7d-f37f7c50cdb2")
 		)
 		(embedded_fonts no)
-		(model "CSD18511KTT.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/4-LIB_CSD18511KTT_MOSFET.stp"
 			(offset
-				(xyz 3.99999994 0 1.17999993)
+				(xyz 4.5 0 1)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 -90)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -1394,12 +1358,6 @@
 		(path "/1d0c6865-ed23-4769-a03a-1c8ec86c589f")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1563,12 +1521,6 @@
 		(path "/30790493-e1e4-4733-9a6a-9e0fec5fac11")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1625,7 +1577,7 @@
 			(uuid "9304a532-559e-4b57-985c-741acb375635")
 		)
 		(embedded_fonts no)
-		(model "EEU-FM1E221.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/7-LIB_EEU-FM1E221_Output_Cap.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1703,12 +1655,6 @@
 		(path "/53ef5ae4-ab0f-41b3-91c3-15b6be97c9c9")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1883,12 +1829,6 @@
 		(path "/60130a19-49a9-4a2b-980e-f8abe5abd838")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2105,6 +2045,17 @@
 			(uuid "0bc50149-5c99-4bd6-ba7f-43961d7885bb")
 		)
 		(embedded_fonts no)
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/17-LIB_K821J15C0GF5TL2_RC_Cap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Buck Converter Footprints:6-LIB_RDEC71E476MWK1H03B_Input_Cap"
 		(layer "F.Cu")
@@ -2161,12 +2112,6 @@
 		(path "/93044592-cbeb-48ac-b299-a2c1e8a7b6df")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2383,15 +2328,15 @@
 			(uuid "a57d8d75-5367-4913-8a10-7b986c2c4da9")
 		)
 		(embedded_fonts no)
-		(model "RDEC71E476MWK1H03B.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/6-LIB_RDEC71E476MWK1H03B_Input_Cap.stp"
 			(offset
-				(xyz 2.499999962 0 18.72999926)
+				(xyz 2.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 90 -180 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -2514,12 +2459,6 @@
 		(path "/0f6d36c7-c04a-45b9-b063-2d7e615b1e3d")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "8" "7" "6" "5")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2746,7 +2685,7 @@
 			(uuid "b9c1ec4e-65dc-42ab-bdd4-a11f4bad6a0a")
 		)
 		(embedded_fonts no)
-		(model "MAX4377TASA+.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/2-LIB_MAX4377TASA_Current_Amp_Equivalent.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2824,12 +2763,6 @@
 		(path "/c87edb4d-c0b5-475e-8d1d-6caba23bcbd8")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3004,12 +2937,6 @@
 		(path "/b31433df-d18c-44ff-8bb8-c125c7740e88")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3226,6 +3153,17 @@
 			(uuid "7011acaf-99e4-4c28-9f15-a5206b7320a7")
 		)
 		(embedded_fonts no)
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/17-LIB_K821J15C0GF5TL2_RC_Cap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Buck Converter Footprints:6-LIB_RDEC71E476MWK1H03B_Input_Cap"
 		(layer "F.Cu")
@@ -3282,12 +3220,6 @@
 		(path "/3c48e300-ed60-4e5d-b88b-2d6c991282f9")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3504,15 +3436,15 @@
 			(uuid "faea5280-1c83-4536-9190-6e57d3057e0b")
 		)
 		(embedded_fonts no)
-		(model "RDEC71E476MWK1H03B.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/6-LIB_RDEC71E476MWK1H03B_Input_Cap.stp"
 			(offset
-				(xyz 2.499999962 0 18.72999926)
+				(xyz 2.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 90 -180 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -3635,12 +3567,6 @@
 		(path "/b376f72a-d402-4e6a-9747-6e7a979ec676")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "8" "7" "6" "5")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3867,7 +3793,7 @@
 			(uuid "4aa8c4cc-463f-4eef-ba72-56fa526ee874")
 		)
 		(embedded_fonts no)
-		(model "UCC27289D.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/1-LIB_UCC27289D_Gate_Driver.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3998,12 +3924,6 @@
 		(path "/0c721ef3-5d55-428a-8f4f-7e58659e2314")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "5" "7" "2" "4" "6" "8")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4357,12 +4277,6 @@
 		(path "/fcf9eaba-ad3c-4cf7-814f-fabc97cbb855")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "4" "1" "3" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4535,9 +4449,9 @@
 			(uuid "2e98df5e-e318-4f29-81f4-70dd20b5a945")
 		)
 		(embedded_fonts no)
-		(model "1SS384TE85LF.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/16-LIB_1SS384TE85LF_Schottky.stp"
 			(offset
-				(xyz 0 0 0.5799999746)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -4613,12 +4527,6 @@
 		(path "/27bcb78a-db88-4c87-bf36-1bb78c65dcd8")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4857,12 +4765,6 @@
 		(path "/18e05f7c-bac1-45fc-9ecf-7b4334bd0d68")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "4" "1" "3" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5013,15 +4915,15 @@
 			(uuid "8bef2ccb-7fab-45f2-abf8-d6cd3f0faaac")
 		)
 		(embedded_fonts no)
-		(model "WSL36372L800FEA.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/11-LIB_WSL36372L800FEA_Current_Sense_Resistor.stp"
 			(offset
-				(xyz 0 4.699999739 0)
+				(xyz 0 4.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -5118,12 +5020,6 @@
 		(path "/a664a932-f99b-47c1-83dd-04aaf982b1a7")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1" "3")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5246,15 +5142,15 @@
 			(uuid "85df54ba-9a47-4729-83ef-aca1cd9b9de3")
 		)
 		(embedded_fonts no)
-		(model "CSD18511KTT.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/4-LIB_CSD18511KTT_MOSFET.stp"
 			(offset
-				(xyz 3.99999994 0 1.17999993)
+				(xyz 4.5 0 1)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 -90)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -5377,12 +5273,6 @@
 		(path "/187d3145-5b49-4603-bfe1-5775aab5c9ba")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5579,15 +5469,15 @@
 			(uuid "29234905-bffd-4956-bac4-a347c8ec664b")
 		)
 		(embedded_fonts no)
-		(model "39380-0102.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/14-LIB_39380-0102_Screw_Mount.stp"
 			(offset
-				(xyz 3.170000029 -1.190000039 -0.1500000037)
+				(xyz 3.17 -1.17 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -5657,12 +5547,6 @@
 		(path "/6115ffa6-2004-43e7-b4f1-cffecba01323")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5837,12 +5721,6 @@
 		(path "/083ad97b-abf1-41e9-b82e-eedc7b5ed83f")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6017,12 +5895,6 @@
 		(path "/153fd9bb-382b-484f-98cf-cee74065fb3a")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6250,12 +6122,6 @@
 		(path "/0d27bc98-a89d-4da7-8bf0-e4ee61c14ca6")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "8" "7" "6" "5")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6468,7 +6334,7 @@
 			(uuid "dcfb74cf-c5ee-4f3f-8875-d6377c4afd1b")
 		)
 		(embedded_fonts no)
-		(model "LF353P.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/3-LIB_LF353P_Voltage_Amp.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6535,12 +6401,6 @@
 		(path "/f208f389-767b-4a1a-812b-2a7a442ae57e")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -6597,7 +6457,7 @@
 			(uuid "aedf0020-cc25-4bce-8f1d-90407af97b67")
 		)
 		(embedded_fonts no)
-		(model "EEU-FM1E221.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/7-LIB_EEU-FM1E221_Output_Cap.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6675,12 +6535,6 @@
 		(path "/f9de8efb-53b6-4211-8da8-7d0ad22884e9")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6866,12 +6720,6 @@
 		(path "/4d08895e-d243-4a9e-93bb-1f234936825f")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7110,12 +6958,6 @@
 		(path "/1670351a-4d35-41f1-8471-a34a72a3887c")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "4" "1" "3" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7288,9 +7130,9 @@
 			(uuid "7978e29e-ccd1-42ef-93e8-d659dcde4298")
 		)
 		(embedded_fonts no)
-		(model "1SS384TE85LF.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/16-LIB_1SS384TE85LF_Schottky.stp"
 			(offset
-				(xyz 0 0 0.5799999746)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7419,12 +7261,6 @@
 		(path "/e97a9a54-f7c7-4935-8999-ee7365d6b003")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7699,12 +7535,6 @@
 		(path "/82418506-fa94-4994-b2c3-24fbf15ec073")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7890,12 +7720,6 @@
 		(path "/6010a14b-8ede-4b95-aed2-2880a75a6788")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8123,12 +7947,6 @@
 		(path "/e4704029-e90e-4843-bf2f-0961fcc1f129")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "4" "1" "3" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8279,15 +8097,15 @@
 			(uuid "a650e000-6e1d-4bb0-9263-40f1ede18f01")
 		)
 		(embedded_fonts no)
-		(model "WSL36372L800FEA.stp"
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/11-LIB_WSL36372L800FEA_Current_Sense_Resistor.stp"
 			(offset
-				(xyz 0 4.699999739 0)
+				(xyz 0 4.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -8357,12 +8175,6 @@
 		(path "/d0c6aadc-e21f-4e06-baad-78c8684b2637")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8537,12 +8349,6 @@
 		(path "/f8d3ba75-26f1-46b1-92fe-0750e7f74758")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8759,6 +8565,17 @@
 			(uuid "302829d1-f440-4b68-8c2a-7bd80ac94e08")
 		)
 		(embedded_fonts no)
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/17-LIB_K821J15C0GF5TL2_RC_Cap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Buck Converter Footprints:17-LIB_K821J15C0GF5TL2_RC_Cap"
 		(layer "F.Cu")
@@ -8815,12 +8632,6 @@
 		(path "/bceff33d-a82e-4c19-a1e4-e8414a9900ad")
 		(sheetname "/")
 		(sheetfile "Synchronous Buck Converter.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9037,6 +8848,17 @@
 			(uuid "ff8211ee-be4e-409f-a97e-345e397bc3f8")
 		)
 		(embedded_fonts no)
+		(model "D:/Personal Engineering Projects/P1 Buck_Converter/KiCad/3D Models/17-LIB_K821J15C0GF5TL2_RC_Cap.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(gr_rect
 		(start 113.5 60.25)
