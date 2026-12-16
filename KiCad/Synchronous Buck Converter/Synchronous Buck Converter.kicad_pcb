@@ -94,7 +94,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R11"
-			(at 5.08 -2.37 0)
+			(at 5.08 0 0)
 			(layer "F.SilkS")
 			(uuid "89bfd37b-5d73-491e-ba23-94799e1de793")
 			(effects
@@ -540,7 +540,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R5"
-			(at 5.08 -2.37 0)
+			(at 5.08 0 0)
 			(layer "F.SilkS")
 			(uuid "90c7e596-7df8-4a07-b022-dbb750aed91a")
 			(effects
@@ -731,7 +731,7 @@
 		(descr "Resistor, Axial_DIN0204 series, Axial, Horizontal, pin pitch=5.08mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0204 series Axial Horizontal pin pitch 5.08mm 0.167W length 3.6mm diameter 1.6mm")
 		(property "Reference" "R2"
-			(at 2.54 -1.92 90)
+			(at 2.54 0 90)
 			(layer "F.SilkS")
 			(uuid "20bd0dcd-ceda-43b5-ad4a-2659e73c489b")
 			(effects
@@ -911,7 +911,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R6"
-			(at 5.08 -2.37 0)
+			(at 5.08 0 0)
 			(layer "F.SilkS")
 			(uuid "06f08747-2383-4efd-8f1d-f967dc004d3f")
 			(effects
@@ -1102,7 +1102,7 @@
 		(descr "KTT-(R-PSFM-G3)")
 		(tags "MOSFET (N-Channel)")
 		(property "Reference" "Q1"
-			(at 4.196 -0.025 90)
+			(at 6.97811 0 90)
 			(layer "F.SilkS")
 			(uuid "79940257-2d59-4943-9e02-c055c69f8cfa")
 			(effects
@@ -1335,7 +1335,7 @@
 		(descr "C, Rect series, Radial, pin pitch=2.50mm, length*width=4.6*4.6mm^2, Capacitor, http://www.wima.de/DE/WIMA_MKS_02.pdf")
 		(tags "C Rect series Radial pin pitch 2.50mm length 4.6mm width 4.6mm Capacitor")
 		(property "Reference" "Cdec3"
-			(at 1.25 -3.55 90)
+			(at 6.5 -0.5 90)
 			(layer "F.SilkS")
 			(uuid "afee6c07-f0c9-4d7a-a9ce-d6bab2c4173d")
 			(effects
@@ -1515,7 +1515,7 @@
 		(descr "CASE CODE 8X11.5")
 		(tags "Capacitor Polarised")
 		(property "Reference" "Cout1"
-			(at 0 0 0)
+			(at 1.75 2.5 0)
 			(layer "F.SilkS")
 			(uuid "b4dd62aa-5182-4615-bca8-111246914906")
 			(effects
@@ -1644,7 +1644,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
-			(at 5.08 -2.37 90)
+			(at 5.08 0 90)
 			(layer "F.SilkS")
 			(uuid "e02c5c52-9e23-4750-90f5-8cf873e2094c")
 			(effects
@@ -1835,7 +1835,7 @@
 		(descr "K821J15C0GF5TL2-1")
 		(tags "Capacitor")
 		(property "Reference" "C3"
-			(at 1.25 0 90)
+			(at 0.5 3 90)
 			(layer "F.SilkS")
 			(uuid "2d48115e-8ee3-4dbf-b106-68b4307c2645")
 			(effects
@@ -2776,7 +2776,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R1"
-			(at 5.08 -2.37 90)
+			(at 5.08 0 90)
 			(layer "F.SilkS")
 			(uuid "89ece304-f205-4294-9c49-6c4ee2fb4310")
 			(effects
@@ -2967,7 +2967,7 @@
 		(descr "K821J15C0GF5TL2-1")
 		(tags "Capacitor")
 		(property "Reference" "C2"
-			(at 1.25 0 90)
+			(at -2.5 0 90)
 			(layer "F.SilkS")
 			(uuid "763b0ca0-caa8-41ee-8b90-bf9963add746")
 			(effects
@@ -3908,7 +3908,7 @@
 		(descr "1SS384TE85LF")
 		(tags "Schottky Diode")
 		(property "Reference" "D1"
-			(at 0 0 90)
+			(at -0.4 -3.55 90)
 			(layer "F.SilkS")
 			(uuid "6190d634-6665-4d44-bc99-a3be32c1ada9")
 			(effects
@@ -4217,7 +4217,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R8"
-			(at 5.08 -2.37 0)
+			(at 5.08 0 0)
 			(layer "F.SilkS")
 			(uuid "7b3b8aed-2392-4eaa-a136-f95ff61aefdf")
 			(effects
@@ -4408,7 +4408,7 @@
 		(descr "WSL3637 0.01 ohm")
 		(tags "Resistor")
 		(property "Reference" "Rsense2"
-			(at 0 0 0)
+			(at -0.425 -6.105 0)
 			(layer "F.SilkS")
 			(uuid "cb1a9dc3-9c9f-411e-b949-e7d489141fac")
 			(effects
@@ -4695,7 +4695,7 @@
 		(descr "KTT-(R-PSFM-G3)")
 		(tags "MOSFET (N-Channel)")
 		(property "Reference" "Q2"
-			(at 4.196 -0.025 90)
+			(at 6.96811 0 90)
 			(layer "F.SilkS")
 			(uuid "4e8ef8a2-1e15-4977-a8e8-a91fef4646a0")
 			(effects
@@ -5621,7 +5621,7 @@
 		(descr "Resistor, Axial_DIN0204 series, Axial, Horizontal, pin pitch=5.08mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0204 series Axial Horizontal pin pitch 5.08mm 0.167W length 3.6mm diameter 1.6mm")
 		(property "Reference" "R4"
-			(at 2.54 -1.92 90)
+			(at 2.54 0 90)
 			(layer "F.SilkS")
 			(uuid "3310cf98-ba06-47c9-ad2a-241410e50f28")
 			(effects
@@ -6150,7 +6150,7 @@
 		(descr "CASE CODE 8X11.5")
 		(tags "Capacitor Polarised")
 		(property "Reference" "Cout2"
-			(at 0 0 0)
+			(at 1.75 -2.25 0)
 			(layer "F.SilkS")
 			(uuid "b9aab97d-4bb6-4a8a-ab05-06b23163e080")
 			(effects
@@ -6279,7 +6279,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R7"
-			(at 5.08 -2.37 0)
+			(at 5.08 0 0)
 			(layer "F.SilkS")
 			(uuid "9e6106a9-66ce-4b9f-9e78-d3fb8f12ffbb")
 			(effects
@@ -6470,7 +6470,7 @@
 		(descr "TSW-106-XX-YY-S")
 		(tags "Connector")
 		(property "Reference" "J3"
-			(at 0 0 90)
+			(at 5.58 2.5 90)
 			(layer "F.SilkS")
 			(uuid "497ff3b8-7b1c-4e5a-8e39-33d4121882c1")
 			(effects
@@ -6818,7 +6818,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R9"
-			(at 5.08 -2.37 0)
+			(at 5.08 0 0)
 			(layer "F.SilkS")
 			(uuid "897d453e-8a43-41aa-ace6-354a230f2b59")
 			(effects
@@ -7009,7 +7009,7 @@
 		(descr "1SS384TE85LF")
 		(tags "Schottky Diode")
 		(property "Reference" "D2"
-			(at 0 0 90)
+			(at 0.4 3.55 90)
 			(layer "F.SilkS")
 			(uuid "d51f9e7f-deba-4040-95b0-ed94ec556473")
 			(effects
@@ -7318,7 +7318,7 @@
 		(descr "39380-0102-1")
 		(tags "Connector")
 		(property "Reference" "J1"
-			(at 3.475 1.65 0)
+			(at 3.475 -0.6 0)
 			(layer "F.SilkS")
 			(uuid "7edf1762-ed0e-4fc3-b2f6-5e3e46da555f")
 			(effects
@@ -7651,7 +7651,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R10"
-			(at 5.08 -2.37 0)
+			(at 5.08 0 0)
 			(layer "F.SilkS")
 			(uuid "5cc277d5-a658-4f73-9322-9f779253955e")
 			(effects
@@ -8022,7 +8022,7 @@
 		(descr "WSL3637 0.01 ohm")
 		(tags "Resistor")
 		(property "Reference" "Rsense1"
-			(at 0 0 0)
+			(at 1.075 -6.105 0)
 			(layer "F.SilkS")
 			(uuid "558de100-58c6-42c5-8101-10de7d367908")
 			(effects
@@ -8309,7 +8309,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R12"
-			(at 5.08 -2.37 0)
+			(at 5.08 0 0)
 			(layer "F.SilkS")
 			(uuid "610fdfbb-e6cb-4ea0-85d8-bd5ccac7e698")
 			(effects
@@ -8500,7 +8500,7 @@
 		(descr "TSW-102-XX-YY-S")
 		(tags "Connector")
 		(property "Reference" "J4"
-			(at 0 0 90)
+			(at 0 2.69 90)
 			(layer "F.SilkS")
 			(uuid "9bc76c45-3e13-405f-b745-81fdb0b4a973")
 			(effects
@@ -8804,7 +8804,7 @@
 		(descr "K821J15C0GF5TL2-1")
 		(tags "Capacitor")
 		(property "Reference" "C4"
-			(at 1.25 0 90)
+			(at 0.5 2.5 90)
 			(layer "F.SilkS")
 			(uuid "df6c2886-4bd1-46b8-87d7-d48573b76612")
 			(effects
@@ -9093,7 +9093,7 @@
 		(descr "K821J15C0GF5TL2-1")
 		(tags "Capacitor")
 		(property "Reference" "C1"
-			(at 1.25 0 90)
+			(at -1.25 2.5 90)
 			(layer "F.SilkS")
 			(uuid "69e234fb-9830-4171-bcfe-49619acb3f11")
 			(effects
@@ -10089,14 +10089,6 @@
 		(layer "F.Cu")
 		(net "/Vin")
 		(uuid "e315353d-083b-4042-9e8d-d917e70c664b")
-	)
-	(via
-		(at 162 83.5)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/Vin")
-		(uuid "9e261a42-3bed-4d8b-8c42-6d2386e826e3")
 	)
 	(segment
 		(start 175.021613 83.4775)
@@ -11399,29 +11391,27 @@
 				(xy 174.445447 81.709204) (xy 174.445445 81.70921) (xy 174.4045 81.915054) (xy 174.4045 81.915057)
 				(xy 174.4045 82.124943) (xy 174.4045 82.124945) (xy 174.404499 82.124945) (xy 174.445445 82.330789)
 				(xy 174.445447 82.330795) (xy 174.525766 82.524701) (xy 174.595601 82.629218) (xy 174.616478 82.695896)
-				(xy 174.597993 82.763276) (xy 174.566844 82.79556) (xy 174.567192 82.795953) (xy 174.56218 82.800394)
-				(xy 174.561404 82.8012) (xy 174.560869 82.801557) (xy 174.560859 82.801565) (xy 174.553832 82.806261)
-				(xy 174.500168 82.842118) (xy 174.386231 82.956055) (xy 174.386229 82.956057) (xy 174.383599 82.958686)
-				(xy 174.383591 82.958694) (xy 172.191605 85.150681) (xy 172.130282 85.184166) (xy 172.103924 85.187)
-				(xy 168.608615 85.187) (xy 168.541576 85.167315) (xy 168.495821 85.114511) (xy 168.485877 85.045353)
-				(xy 168.494054 85.015547) (xy 168.554072 84.870649) (xy 168.554074 84.870641) (xy 168.594999 84.664897)
-				(xy 168.595 84.664894) (xy 168.595 84.455106) (xy 168.594999 84.455102) (xy 168.554074 84.249358)
-				(xy 168.554072 84.24935) (xy 168.473791 84.055534) (xy 168.473788 84.055528) (xy 168.439435 84.004117)
-				(xy 168.439434 84.004116) (xy 167.895 84.548551) (xy 167.895 84.511947) (xy 167.870126 84.419115)
-				(xy 167.822073 84.335884) (xy 167.754116 84.267927) (xy 167.670885 84.219874) (xy 167.578053 84.195)
-				(xy 167.541447 84.195) (xy 168.085882 83.650563) (xy 168.034464 83.616207) (xy 167.840649 83.535927)
-				(xy 167.840641 83.535925) (xy 167.634897 83.495) (xy 167.425102 83.495) (xy 167.219358 83.535925)
-				(xy 167.21935 83.535927) (xy 167.025535 83.616207) (xy 167.025532 83.616209) (xy 166.974117 83.650564)
-				(xy 167.518554 84.195) (xy 167.481947 84.195) (xy 167.389115 84.219874) (xy 167.305884 84.267927)
-				(xy 167.237927 84.335884) (xy 167.189874 84.419115) (xy 167.165 84.511947) (xy 167.165 84.548553)
-				(xy 166.620564 84.004117) (xy 166.586209 84.055532) (xy 166.586207 84.055535) (xy 166.505927 84.24935)
-				(xy 166.505925 84.249358) (xy 166.465 84.455102) (xy 166.465 84.664897) (xy 166.505925 84.870641)
-				(xy 166.505927 84.870649) (xy 166.565946 85.015547) (xy 166.573415 85.085017) (xy 166.54214 85.147496)
-				(xy 166.482051 85.183148) (xy 166.451385 85.187) (xy 164.895189 85.187) (xy 164.82815 85.167315)
-				(xy 164.807508 85.150681) (xy 164.5614 84.904573) (xy 164.527915 84.84325) (xy 164.532899 84.773558)
-				(xy 164.574771 84.717625) (xy 164.629683 84.694419) (xy 164.781002 84.670451) (xy 164.960637 84.612085)
-				(xy 165.128937 84.526331) (xy 165.154328 84.507883) (xy 165.154328 84.507882) (xy 164.496446 83.85)
-				(xy 164.546078 83.85) (xy 164.635095 83.826148) (xy 164.714905 83.78007) (xy 164.78007 83.714905)
+				(xy 174.597993 82.763276) (xy 174.56139 82.801209) (xy 174.50017 82.842115) (xy 174.500169 82.842116)
+				(xy 174.471486 82.8708) (xy 174.386231 82.956055) (xy 172.191605 85.150681) (xy 172.130282 85.184166)
+				(xy 172.103924 85.187) (xy 168.608615 85.187) (xy 168.541576 85.167315) (xy 168.495821 85.114511)
+				(xy 168.485877 85.045353) (xy 168.494054 85.015547) (xy 168.554072 84.870649) (xy 168.554074 84.870641)
+				(xy 168.594999 84.664897) (xy 168.595 84.664894) (xy 168.595 84.455106) (xy 168.594999 84.455102)
+				(xy 168.554074 84.249358) (xy 168.554072 84.24935) (xy 168.473791 84.055534) (xy 168.473788 84.055528)
+				(xy 168.439435 84.004117) (xy 168.439434 84.004116) (xy 167.895 84.548551) (xy 167.895 84.511947)
+				(xy 167.870126 84.419115) (xy 167.822073 84.335884) (xy 167.754116 84.267927) (xy 167.670885 84.219874)
+				(xy 167.578053 84.195) (xy 167.541447 84.195) (xy 168.085882 83.650563) (xy 168.034464 83.616207)
+				(xy 167.840649 83.535927) (xy 167.840641 83.535925) (xy 167.634897 83.495) (xy 167.425102 83.495)
+				(xy 167.219358 83.535925) (xy 167.21935 83.535927) (xy 167.025535 83.616207) (xy 167.025532 83.616209)
+				(xy 166.974117 83.650564) (xy 167.518554 84.195) (xy 167.481947 84.195) (xy 167.389115 84.219874)
+				(xy 167.305884 84.267927) (xy 167.237927 84.335884) (xy 167.189874 84.419115) (xy 167.165 84.511947)
+				(xy 167.165 84.548553) (xy 166.620564 84.004117) (xy 166.586209 84.055532) (xy 166.586207 84.055535)
+				(xy 166.505927 84.24935) (xy 166.505925 84.249358) (xy 166.465 84.455102) (xy 166.465 84.664897)
+				(xy 166.505925 84.870641) (xy 166.505927 84.870649) (xy 166.565946 85.015547) (xy 166.573415 85.085017)
+				(xy 166.54214 85.147496) (xy 166.482051 85.183148) (xy 166.451385 85.187) (xy 164.895189 85.187)
+				(xy 164.82815 85.167315) (xy 164.807508 85.150681) (xy 164.5614 84.904573) (xy 164.527915 84.84325)
+				(xy 164.532899 84.773558) (xy 164.574771 84.717625) (xy 164.629683 84.694419) (xy 164.781002 84.670451)
+				(xy 164.960637 84.612085) (xy 165.128937 84.526331) (xy 165.154328 84.507883) (xy 165.154328 84.507882)
+				(xy 164.496446 83.85) (xy 164.546078 83.85) (xy 164.635095 83.826148) (xy 164.714905 83.78007) (xy 164.78007 83.714905)
 				(xy 164.826148 83.635095) (xy 164.85 83.546078) (xy 164.85 83.499999) (xy 164.853554 83.499999)
 				(xy 164.853554 83.5) (xy 165.507882 84.154328) (xy 165.507883 84.154328) (xy 165.526331 84.128937)
 				(xy 165.612085 83.960637) (xy 165.670452 83.781002) (xy 165.686865 83.677377) (xy 165.7 83.594447)
